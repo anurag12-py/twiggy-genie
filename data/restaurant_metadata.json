@@ -1,0 +1,4442 @@
+[
+  {
+    "restaurant_id": "R001",
+    "review_count": 152,
+    "delivery_fee": 25,
+    "packaging_fee": 5,
+    "minimum_order": 0,
+    "group_order_enabled": true,
+    "image": null,
+    "is_simulated": true,
+    "offers": [
+      {
+        "code": "SAVE10",
+        "discount_percent": 10,
+        "max_discount": 50,
+        "min_order": 199,
+        "active": true,
+        "is_simulated": true
+      }
+    ],
+    "reviews": [
+      {
+        "rating": 5,
+        "comment": "Enjoyed the food and packaging.",
+        "is_simulated": true
+      },
+      {
+        "rating": 5,
+        "comment": "Would order again.",
+        "is_simulated": true
+      },
+      {
+        "rating": 4,
+        "comment": "Food was packed neatly.",
+        "is_simulated": true
+      }
+    ]
+  },
+  {
+    "restaurant_id": "R002",
+    "review_count": 180,
+    "delivery_fee": 15,
+    "packaging_fee": 0,
+    "minimum_order": 0,
+    "group_order_enabled": true,
+    "image": null,
+    "is_simulated": true,
+    "offers": [
+      {
+        "code": "SAVE25",
+        "discount_percent": 25,
+        "max_discount": 50,
+        "min_order": 199,
+        "active": true,
+        "is_simulated": true
+      }
+    ],
+    "reviews": [
+      {
+        "rating": 5,
+        "comment": "Would order again.",
+        "is_simulated": true
+      },
+      {
+        "rating": 5,
+        "comment": "Enjoyed the food and packaging.",
+        "is_simulated": true
+      },
+      {
+        "rating": 4,
+        "comment": "Food was packed neatly.",
+        "is_simulated": true
+      }
+    ]
+  },
+  {
+    "restaurant_id": "R003",
+    "review_count": 2282,
+    "delivery_fee": 30,
+    "packaging_fee": 5,
+    "minimum_order": 99,
+    "group_order_enabled": true,
+    "image": null,
+    "is_simulated": true,
+    "offers": [
+      {
+        "code": "SAVE15",
+        "discount_percent": 15,
+        "max_discount": 100,
+        "min_order": 199,
+        "active": true,
+        "is_simulated": true
+      }
+    ],
+    "reviews": [
+      {
+        "rating": 4,
+        "comment": "Food was packed neatly.",
+        "is_simulated": true
+      },
+      {
+        "rating": 5,
+        "comment": "Enjoyed the food and packaging.",
+        "is_simulated": true
+      },
+      {
+        "rating": 3,
+        "comment": "Average experience.",
+        "is_simulated": true
+      }
+    ]
+  },
+  {
+    "restaurant_id": "R004",
+    "review_count": 1443,
+    "delivery_fee": 25,
+    "packaging_fee": 5,
+    "minimum_order": 0,
+    "group_order_enabled": true,
+    "image": null,
+    "is_simulated": true,
+    "offers": [
+      {
+        "code": "SAVE25",
+        "discount_percent": 25,
+        "max_discount": 75,
+        "min_order": 199,
+        "active": true,
+        "is_simulated": true
+      }
+    ],
+    "reviews": [
+      {
+        "rating": 5,
+        "comment": "Enjoyed the food and packaging.",
+        "is_simulated": true
+      },
+      {
+        "rating": 5,
+        "comment": "Would order again.",
+        "is_simulated": true
+      },
+      {
+        "rating": 4,
+        "comment": "Good taste and portion size.",
+        "is_simulated": true
+      }
+    ]
+  },
+  {
+    "restaurant_id": "R005",
+    "review_count": 1520,
+    "delivery_fee": 25,
+    "packaging_fee": 10,
+    "minimum_order": 0,
+    "group_order_enabled": true,
+    "image": null,
+    "is_simulated": true,
+    "offers": [
+      {
+        "code": "SAVE10",
+        "discount_percent": 10,
+        "max_discount": 100,
+        "min_order": 199,
+        "active": true,
+        "is_simulated": true
+      }
+    ],
+    "reviews": [
+      {
+        "rating": 3,
+        "comment": "Average experience.",
+        "is_simulated": true
+      },
+      {
+        "rating": 5,
+        "comment": "Enjoyed the food and packaging.",
+        "is_simulated": true
+      },
+      {
+        "rating": 4,
+        "comment": "Good taste and portion size.",
+        "is_simulated": true
+      }
+    ]
+  },
+  {
+    "restaurant_id": "R006",
+    "review_count": 2311,
+    "delivery_fee": 25,
+    "packaging_fee": 10,
+    "minimum_order": 149,
+    "group_order_enabled": true,
+    "image": null,
+    "is_simulated": true,
+    "offers": [
+      {
+        "code": "SAVE10",
+        "discount_percent": 10,
+        "max_discount": 50,
+        "min_order": 199,
+        "active": true,
+        "is_simulated": true
+      }
+    ],
+    "reviews": [
+      {
+        "rating": 5,
+        "comment": "Enjoyed the food and packaging.",
+        "is_simulated": true
+      },
+      {
+        "rating": 5,
+        "comment": "Would order again.",
+        "is_simulated": true
+      },
+      {
+        "rating": 4,
+        "comment": "Food was packed neatly.",
+        "is_simulated": true
+      }
+    ]
+  },
+  {
+    "restaurant_id": "R007",
+    "review_count": 1235,
+    "delivery_fee": 15,
+    "packaging_fee": 5,
+    "minimum_order": 0,
+    "group_order_enabled": true,
+    "image": null,
+    "is_simulated": true,
+    "offers": [
+      {
+        "code": "SAVE15",
+        "discount_percent": 15,
+        "max_discount": 75,
+        "min_order": 199,
+        "active": true,
+        "is_simulated": true
+      }
+    ],
+    "reviews": [
+      {
+        "rating": 4,
+        "comment": "Food was packed neatly.",
+        "is_simulated": true
+      },
+      {
+        "rating": 3,
+        "comment": "Average experience.",
+        "is_simulated": true
+      },
+      {
+        "rating": 5,
+        "comment": "Would order again.",
+        "is_simulated": true
+      }
+    ]
+  },
+  {
+    "restaurant_id": "R008",
+    "review_count": 716,
+    "delivery_fee": 25,
+    "packaging_fee": 10,
+    "minimum_order": 0,
+    "group_order_enabled": true,
+    "image": null,
+    "is_simulated": true,
+    "offers": [
+      {
+        "code": "SAVE20",
+        "discount_percent": 20,
+        "max_discount": 100,
+        "min_order": 199,
+        "active": true,
+        "is_simulated": true
+      }
+    ],
+    "reviews": [
+      {
+        "rating": 4,
+        "comment": "Food was packed neatly.",
+        "is_simulated": true
+      },
+      {
+        "rating": 5,
+        "comment": "Enjoyed the food and packaging.",
+        "is_simulated": true
+      },
+      {
+        "rating": 5,
+        "comment": "Would order again.",
+        "is_simulated": true
+      }
+    ]
+  },
+  {
+    "restaurant_id": "R009",
+    "review_count": 2237,
+    "delivery_fee": 20,
+    "packaging_fee": 5,
+    "minimum_order": 99,
+    "group_order_enabled": true,
+    "image": null,
+    "is_simulated": true,
+    "offers": [
+      {
+        "code": "SAVE15",
+        "discount_percent": 15,
+        "max_discount": 75,
+        "min_order": 199,
+        "active": true,
+        "is_simulated": true
+      }
+    ],
+    "reviews": [
+      {
+        "rating": 4,
+        "comment": "Food was packed neatly.",
+        "is_simulated": true
+      },
+      {
+        "rating": 4,
+        "comment": "Good taste and portion size.",
+        "is_simulated": true
+      },
+      {
+        "rating": 5,
+        "comment": "Would order again.",
+        "is_simulated": true
+      }
+    ]
+  },
+  {
+    "restaurant_id": "R010",
+    "review_count": 279,
+    "delivery_fee": 20,
+    "packaging_fee": 0,
+    "minimum_order": 99,
+    "group_order_enabled": true,
+    "image": null,
+    "is_simulated": true,
+    "offers": [
+      {
+        "code": "SAVE20",
+        "discount_percent": 20,
+        "max_discount": 75,
+        "min_order": 199,
+        "active": true,
+        "is_simulated": true
+      }
+    ],
+    "reviews": [
+      {
+        "rating": 4,
+        "comment": "Food was packed neatly.",
+        "is_simulated": true
+      },
+      {
+        "rating": 5,
+        "comment": "Enjoyed the food and packaging.",
+        "is_simulated": true
+      },
+      {
+        "rating": 3,
+        "comment": "Average experience.",
+        "is_simulated": true
+      }
+    ]
+  },
+  {
+    "restaurant_id": "R011",
+    "review_count": 1338,
+    "delivery_fee": 20,
+    "packaging_fee": 15,
+    "minimum_order": 99,
+    "group_order_enabled": true,
+    "image": null,
+    "is_simulated": true,
+    "offers": [
+      {
+        "code": "SAVE30",
+        "discount_percent": 30,
+        "max_discount": 100,
+        "min_order": 199,
+        "active": true,
+        "is_simulated": true
+      }
+    ],
+    "reviews": [
+      {
+        "rating": 3,
+        "comment": "Average experience.",
+        "is_simulated": true
+      },
+      {
+        "rating": 4,
+        "comment": "Good taste and portion size.",
+        "is_simulated": true
+      },
+      {
+        "rating": 5,
+        "comment": "Would order again.",
+        "is_simulated": true
+      }
+    ]
+  },
+  {
+    "restaurant_id": "R012",
+    "review_count": 1060,
+    "delivery_fee": 40,
+    "packaging_fee": 10,
+    "minimum_order": 149,
+    "group_order_enabled": true,
+    "image": null,
+    "is_simulated": true,
+    "offers": [
+      {
+        "code": "SAVE15",
+        "discount_percent": 15,
+        "max_discount": 100,
+        "min_order": 199,
+        "active": true,
+        "is_simulated": true
+      }
+    ],
+    "reviews": [
+      {
+        "rating": 3,
+        "comment": "Average experience.",
+        "is_simulated": true
+      },
+      {
+        "rating": 5,
+        "comment": "Would order again.",
+        "is_simulated": true
+      },
+      {
+        "rating": 4,
+        "comment": "Good taste and portion size.",
+        "is_simulated": true
+      }
+    ]
+  },
+  {
+    "restaurant_id": "R013",
+    "review_count": 616,
+    "delivery_fee": 40,
+    "packaging_fee": 15,
+    "minimum_order": 0,
+    "group_order_enabled": true,
+    "image": null,
+    "is_simulated": true,
+    "offers": [
+      {
+        "code": "SAVE15",
+        "discount_percent": 15,
+        "max_discount": 50,
+        "min_order": 199,
+        "active": false,
+        "is_simulated": true
+      }
+    ],
+    "reviews": [
+      {
+        "rating": 5,
+        "comment": "Enjoyed the food and packaging.",
+        "is_simulated": true
+      },
+      {
+        "rating": 4,
+        "comment": "Good taste and portion size.",
+        "is_simulated": true
+      },
+      {
+        "rating": 4,
+        "comment": "Food was packed neatly.",
+        "is_simulated": true
+      }
+    ]
+  },
+  {
+    "restaurant_id": "R014",
+    "review_count": 1779,
+    "delivery_fee": 40,
+    "packaging_fee": 0,
+    "minimum_order": 99,
+    "group_order_enabled": true,
+    "image": null,
+    "is_simulated": true,
+    "offers": [
+      {
+        "code": "SAVE15",
+        "discount_percent": 15,
+        "max_discount": 75,
+        "min_order": 199,
+        "active": true,
+        "is_simulated": true
+      }
+    ],
+    "reviews": [
+      {
+        "rating": 5,
+        "comment": "Would order again.",
+        "is_simulated": true
+      },
+      {
+        "rating": 3,
+        "comment": "Average experience.",
+        "is_simulated": true
+      },
+      {
+        "rating": 4,
+        "comment": "Food was packed neatly.",
+        "is_simulated": true
+      }
+    ]
+  },
+  {
+    "restaurant_id": "R015",
+    "review_count": 2316,
+    "delivery_fee": 15,
+    "packaging_fee": 0,
+    "minimum_order": 149,
+    "group_order_enabled": true,
+    "image": null,
+    "is_simulated": true,
+    "offers": [
+      {
+        "code": "SAVE20",
+        "discount_percent": 20,
+        "max_discount": 100,
+        "min_order": 199,
+        "active": true,
+        "is_simulated": true
+      }
+    ],
+    "reviews": [
+      {
+        "rating": 4,
+        "comment": "Food was packed neatly.",
+        "is_simulated": true
+      },
+      {
+        "rating": 5,
+        "comment": "Would order again.",
+        "is_simulated": true
+      },
+      {
+        "rating": 5,
+        "comment": "Enjoyed the food and packaging.",
+        "is_simulated": true
+      }
+    ]
+  },
+  {
+    "restaurant_id": "R016",
+    "review_count": 1830,
+    "delivery_fee": 20,
+    "packaging_fee": 15,
+    "minimum_order": 0,
+    "group_order_enabled": true,
+    "image": null,
+    "is_simulated": true,
+    "offers": [
+      {
+        "code": "SAVE20",
+        "discount_percent": 20,
+        "max_discount": 100,
+        "min_order": 199,
+        "active": true,
+        "is_simulated": true
+      }
+    ],
+    "reviews": [
+      {
+        "rating": 4,
+        "comment": "Food was packed neatly.",
+        "is_simulated": true
+      },
+      {
+        "rating": 4,
+        "comment": "Good taste and portion size.",
+        "is_simulated": true
+      },
+      {
+        "rating": 5,
+        "comment": "Would order again.",
+        "is_simulated": true
+      }
+    ]
+  },
+  {
+    "restaurant_id": "R017",
+    "review_count": 1272,
+    "delivery_fee": 40,
+    "packaging_fee": 5,
+    "minimum_order": 0,
+    "group_order_enabled": true,
+    "image": null,
+    "is_simulated": true,
+    "offers": [
+      {
+        "code": "SAVE10",
+        "discount_percent": 10,
+        "max_discount": 75,
+        "min_order": 199,
+        "active": true,
+        "is_simulated": true
+      }
+    ],
+    "reviews": [
+      {
+        "rating": 4,
+        "comment": "Good taste and portion size.",
+        "is_simulated": true
+      },
+      {
+        "rating": 5,
+        "comment": "Enjoyed the food and packaging.",
+        "is_simulated": true
+      },
+      {
+        "rating": 4,
+        "comment": "Food was packed neatly.",
+        "is_simulated": true
+      }
+    ]
+  },
+  {
+    "restaurant_id": "R018",
+    "review_count": 2051,
+    "delivery_fee": 15,
+    "packaging_fee": 0,
+    "minimum_order": 99,
+    "group_order_enabled": true,
+    "image": null,
+    "is_simulated": true,
+    "offers": [
+      {
+        "code": "SAVE20",
+        "discount_percent": 20,
+        "max_discount": 75,
+        "min_order": 199,
+        "active": true,
+        "is_simulated": true
+      }
+    ],
+    "reviews": [
+      {
+        "rating": 4,
+        "comment": "Good taste and portion size.",
+        "is_simulated": true
+      },
+      {
+        "rating": 5,
+        "comment": "Enjoyed the food and packaging.",
+        "is_simulated": true
+      },
+      {
+        "rating": 3,
+        "comment": "Average experience.",
+        "is_simulated": true
+      }
+    ]
+  },
+  {
+    "restaurant_id": "R019",
+    "review_count": 372,
+    "delivery_fee": 15,
+    "packaging_fee": 15,
+    "minimum_order": 0,
+    "group_order_enabled": true,
+    "image": null,
+    "is_simulated": true,
+    "offers": [
+      {
+        "code": "SAVE30",
+        "discount_percent": 30,
+        "max_discount": 100,
+        "min_order": 199,
+        "active": true,
+        "is_simulated": true
+      }
+    ],
+    "reviews": [
+      {
+        "rating": 4,
+        "comment": "Good taste and portion size.",
+        "is_simulated": true
+      },
+      {
+        "rating": 5,
+        "comment": "Would order again.",
+        "is_simulated": true
+      },
+      {
+        "rating": 4,
+        "comment": "Food was packed neatly.",
+        "is_simulated": true
+      }
+    ]
+  },
+  {
+    "restaurant_id": "R020",
+    "review_count": 2301,
+    "delivery_fee": 20,
+    "packaging_fee": 10,
+    "minimum_order": 149,
+    "group_order_enabled": true,
+    "image": null,
+    "is_simulated": true,
+    "offers": [
+      {
+        "code": "SAVE25",
+        "discount_percent": 25,
+        "max_discount": 100,
+        "min_order": 199,
+        "active": true,
+        "is_simulated": true
+      }
+    ],
+    "reviews": [
+      {
+        "rating": 3,
+        "comment": "Average experience.",
+        "is_simulated": true
+      },
+      {
+        "rating": 4,
+        "comment": "Good taste and portion size.",
+        "is_simulated": true
+      },
+      {
+        "rating": 4,
+        "comment": "Food was packed neatly.",
+        "is_simulated": true
+      }
+    ]
+  },
+  {
+    "restaurant_id": "R021",
+    "review_count": 1326,
+    "delivery_fee": 30,
+    "packaging_fee": 10,
+    "minimum_order": 99,
+    "group_order_enabled": true,
+    "image": null,
+    "is_simulated": true,
+    "offers": [
+      {
+        "code": "SAVE15",
+        "discount_percent": 15,
+        "max_discount": 100,
+        "min_order": 199,
+        "active": true,
+        "is_simulated": true
+      }
+    ],
+    "reviews": [
+      {
+        "rating": 3,
+        "comment": "Average experience.",
+        "is_simulated": true
+      },
+      {
+        "rating": 5,
+        "comment": "Enjoyed the food and packaging.",
+        "is_simulated": true
+      },
+      {
+        "rating": 5,
+        "comment": "Would order again.",
+        "is_simulated": true
+      }
+    ]
+  },
+  {
+    "restaurant_id": "R022",
+    "review_count": 312,
+    "delivery_fee": 25,
+    "packaging_fee": 0,
+    "minimum_order": 149,
+    "group_order_enabled": true,
+    "image": null,
+    "is_simulated": true,
+    "offers": [
+      {
+        "code": "SAVE15",
+        "discount_percent": 15,
+        "max_discount": 100,
+        "min_order": 199,
+        "active": true,
+        "is_simulated": true
+      }
+    ],
+    "reviews": [
+      {
+        "rating": 4,
+        "comment": "Good taste and portion size.",
+        "is_simulated": true
+      },
+      {
+        "rating": 5,
+        "comment": "Would order again.",
+        "is_simulated": true
+      },
+      {
+        "rating": 5,
+        "comment": "Enjoyed the food and packaging.",
+        "is_simulated": true
+      }
+    ]
+  },
+  {
+    "restaurant_id": "R023",
+    "review_count": 291,
+    "delivery_fee": 20,
+    "packaging_fee": 0,
+    "minimum_order": 0,
+    "group_order_enabled": true,
+    "image": null,
+    "is_simulated": true,
+    "offers": [
+      {
+        "code": "SAVE10",
+        "discount_percent": 10,
+        "max_discount": 75,
+        "min_order": 199,
+        "active": true,
+        "is_simulated": true
+      }
+    ],
+    "reviews": [
+      {
+        "rating": 5,
+        "comment": "Enjoyed the food and packaging.",
+        "is_simulated": true
+      },
+      {
+        "rating": 4,
+        "comment": "Good taste and portion size.",
+        "is_simulated": true
+      },
+      {
+        "rating": 3,
+        "comment": "Average experience.",
+        "is_simulated": true
+      }
+    ]
+  },
+  {
+    "restaurant_id": "R024",
+    "review_count": 927,
+    "delivery_fee": 40,
+    "packaging_fee": 5,
+    "minimum_order": 149,
+    "group_order_enabled": true,
+    "image": null,
+    "is_simulated": true,
+    "offers": [
+      {
+        "code": "SAVE25",
+        "discount_percent": 25,
+        "max_discount": 100,
+        "min_order": 199,
+        "active": true,
+        "is_simulated": true
+      }
+    ],
+    "reviews": [
+      {
+        "rating": 5,
+        "comment": "Would order again.",
+        "is_simulated": true
+      },
+      {
+        "rating": 3,
+        "comment": "Average experience.",
+        "is_simulated": true
+      },
+      {
+        "rating": 5,
+        "comment": "Enjoyed the food and packaging.",
+        "is_simulated": true
+      }
+    ]
+  },
+  {
+    "restaurant_id": "R025",
+    "review_count": 1717,
+    "delivery_fee": 20,
+    "packaging_fee": 0,
+    "minimum_order": 0,
+    "group_order_enabled": true,
+    "image": null,
+    "is_simulated": true,
+    "offers": [
+      {
+        "code": "SAVE25",
+        "discount_percent": 25,
+        "max_discount": 100,
+        "min_order": 199,
+        "active": true,
+        "is_simulated": true
+      }
+    ],
+    "reviews": [
+      {
+        "rating": 3,
+        "comment": "Average experience.",
+        "is_simulated": true
+      },
+      {
+        "rating": 4,
+        "comment": "Food was packed neatly.",
+        "is_simulated": true
+      },
+      {
+        "rating": 4,
+        "comment": "Good taste and portion size.",
+        "is_simulated": true
+      }
+    ]
+  },
+  {
+    "restaurant_id": "R026",
+    "review_count": 1962,
+    "delivery_fee": 15,
+    "packaging_fee": 0,
+    "minimum_order": 0,
+    "group_order_enabled": true,
+    "image": null,
+    "is_simulated": true,
+    "offers": [
+      {
+        "code": "SAVE25",
+        "discount_percent": 25,
+        "max_discount": 75,
+        "min_order": 199,
+        "active": false,
+        "is_simulated": true
+      }
+    ],
+    "reviews": [
+      {
+        "rating": 4,
+        "comment": "Food was packed neatly.",
+        "is_simulated": true
+      },
+      {
+        "rating": 5,
+        "comment": "Enjoyed the food and packaging.",
+        "is_simulated": true
+      },
+      {
+        "rating": 3,
+        "comment": "Average experience.",
+        "is_simulated": true
+      }
+    ]
+  },
+  {
+    "restaurant_id": "R027",
+    "review_count": 829,
+    "delivery_fee": 40,
+    "packaging_fee": 15,
+    "minimum_order": 0,
+    "group_order_enabled": true,
+    "image": null,
+    "is_simulated": true,
+    "offers": [
+      {
+        "code": "SAVE15",
+        "discount_percent": 15,
+        "max_discount": 75,
+        "min_order": 199,
+        "active": true,
+        "is_simulated": true
+      }
+    ],
+    "reviews": [
+      {
+        "rating": 4,
+        "comment": "Good taste and portion size.",
+        "is_simulated": true
+      },
+      {
+        "rating": 4,
+        "comment": "Food was packed neatly.",
+        "is_simulated": true
+      },
+      {
+        "rating": 5,
+        "comment": "Would order again.",
+        "is_simulated": true
+      }
+    ]
+  },
+  {
+    "restaurant_id": "R028",
+    "review_count": 358,
+    "delivery_fee": 30,
+    "packaging_fee": 0,
+    "minimum_order": 0,
+    "group_order_enabled": true,
+    "image": null,
+    "is_simulated": true,
+    "offers": [
+      {
+        "code": "SAVE15",
+        "discount_percent": 15,
+        "max_discount": 100,
+        "min_order": 199,
+        "active": true,
+        "is_simulated": true
+      }
+    ],
+    "reviews": [
+      {
+        "rating": 5,
+        "comment": "Would order again.",
+        "is_simulated": true
+      },
+      {
+        "rating": 5,
+        "comment": "Enjoyed the food and packaging.",
+        "is_simulated": true
+      },
+      {
+        "rating": 3,
+        "comment": "Average experience.",
+        "is_simulated": true
+      }
+    ]
+  },
+  {
+    "restaurant_id": "R029",
+    "review_count": 731,
+    "delivery_fee": 30,
+    "packaging_fee": 15,
+    "minimum_order": 99,
+    "group_order_enabled": true,
+    "image": null,
+    "is_simulated": true,
+    "offers": [
+      {
+        "code": "SAVE15",
+        "discount_percent": 15,
+        "max_discount": 50,
+        "min_order": 199,
+        "active": true,
+        "is_simulated": true
+      }
+    ],
+    "reviews": [
+      {
+        "rating": 3,
+        "comment": "Average experience.",
+        "is_simulated": true
+      },
+      {
+        "rating": 5,
+        "comment": "Enjoyed the food and packaging.",
+        "is_simulated": true
+      },
+      {
+        "rating": 5,
+        "comment": "Would order again.",
+        "is_simulated": true
+      }
+    ]
+  },
+  {
+    "restaurant_id": "R030",
+    "review_count": 58,
+    "delivery_fee": 30,
+    "packaging_fee": 10,
+    "minimum_order": 99,
+    "group_order_enabled": true,
+    "image": null,
+    "is_simulated": true,
+    "offers": [
+      {
+        "code": "SAVE25",
+        "discount_percent": 25,
+        "max_discount": 75,
+        "min_order": 199,
+        "active": true,
+        "is_simulated": true
+      }
+    ],
+    "reviews": [
+      {
+        "rating": 3,
+        "comment": "Average experience.",
+        "is_simulated": true
+      },
+      {
+        "rating": 5,
+        "comment": "Would order again.",
+        "is_simulated": true
+      },
+      {
+        "rating": 5,
+        "comment": "Enjoyed the food and packaging.",
+        "is_simulated": true
+      }
+    ]
+  },
+  {
+    "restaurant_id": "R031",
+    "review_count": 1265,
+    "delivery_fee": 20,
+    "packaging_fee": 0,
+    "minimum_order": 149,
+    "group_order_enabled": true,
+    "image": null,
+    "is_simulated": true,
+    "offers": [
+      {
+        "code": "SAVE15",
+        "discount_percent": 15,
+        "max_discount": 100,
+        "min_order": 199,
+        "active": true,
+        "is_simulated": true
+      }
+    ],
+    "reviews": [
+      {
+        "rating": 5,
+        "comment": "Would order again.",
+        "is_simulated": true
+      },
+      {
+        "rating": 5,
+        "comment": "Enjoyed the food and packaging.",
+        "is_simulated": true
+      },
+      {
+        "rating": 4,
+        "comment": "Food was packed neatly.",
+        "is_simulated": true
+      }
+    ]
+  },
+  {
+    "restaurant_id": "R032",
+    "review_count": 284,
+    "delivery_fee": 15,
+    "packaging_fee": 15,
+    "minimum_order": 149,
+    "group_order_enabled": true,
+    "image": null,
+    "is_simulated": true,
+    "offers": [
+      {
+        "code": "SAVE20",
+        "discount_percent": 20,
+        "max_discount": 100,
+        "min_order": 199,
+        "active": true,
+        "is_simulated": true
+      }
+    ],
+    "reviews": [
+      {
+        "rating": 4,
+        "comment": "Good taste and portion size.",
+        "is_simulated": true
+      },
+      {
+        "rating": 5,
+        "comment": "Enjoyed the food and packaging.",
+        "is_simulated": true
+      },
+      {
+        "rating": 4,
+        "comment": "Food was packed neatly.",
+        "is_simulated": true
+      }
+    ]
+  },
+  {
+    "restaurant_id": "R033",
+    "review_count": 811,
+    "delivery_fee": 15,
+    "packaging_fee": 0,
+    "minimum_order": 149,
+    "group_order_enabled": true,
+    "image": null,
+    "is_simulated": true,
+    "offers": [
+      {
+        "code": "SAVE10",
+        "discount_percent": 10,
+        "max_discount": 50,
+        "min_order": 199,
+        "active": true,
+        "is_simulated": true
+      }
+    ],
+    "reviews": [
+      {
+        "rating": 3,
+        "comment": "Average experience.",
+        "is_simulated": true
+      },
+      {
+        "rating": 5,
+        "comment": "Enjoyed the food and packaging.",
+        "is_simulated": true
+      },
+      {
+        "rating": 4,
+        "comment": "Food was packed neatly.",
+        "is_simulated": true
+      }
+    ]
+  },
+  {
+    "restaurant_id": "R034",
+    "review_count": 2421,
+    "delivery_fee": 40,
+    "packaging_fee": 0,
+    "minimum_order": 149,
+    "group_order_enabled": true,
+    "image": null,
+    "is_simulated": true,
+    "offers": [
+      {
+        "code": "SAVE15",
+        "discount_percent": 15,
+        "max_discount": 50,
+        "min_order": 199,
+        "active": true,
+        "is_simulated": true
+      }
+    ],
+    "reviews": [
+      {
+        "rating": 3,
+        "comment": "Average experience.",
+        "is_simulated": true
+      },
+      {
+        "rating": 4,
+        "comment": "Food was packed neatly.",
+        "is_simulated": true
+      },
+      {
+        "rating": 4,
+        "comment": "Good taste and portion size.",
+        "is_simulated": true
+      }
+    ]
+  },
+  {
+    "restaurant_id": "R035",
+    "review_count": 1336,
+    "delivery_fee": 20,
+    "packaging_fee": 10,
+    "minimum_order": 99,
+    "group_order_enabled": true,
+    "image": null,
+    "is_simulated": true,
+    "offers": [
+      {
+        "code": "SAVE15",
+        "discount_percent": 15,
+        "max_discount": 50,
+        "min_order": 199,
+        "active": true,
+        "is_simulated": true
+      }
+    ],
+    "reviews": [
+      {
+        "rating": 4,
+        "comment": "Food was packed neatly.",
+        "is_simulated": true
+      },
+      {
+        "rating": 3,
+        "comment": "Average experience.",
+        "is_simulated": true
+      },
+      {
+        "rating": 4,
+        "comment": "Good taste and portion size.",
+        "is_simulated": true
+      }
+    ]
+  },
+  {
+    "restaurant_id": "R036",
+    "review_count": 88,
+    "delivery_fee": 30,
+    "packaging_fee": 0,
+    "minimum_order": 0,
+    "group_order_enabled": true,
+    "image": null,
+    "is_simulated": true,
+    "offers": [
+      {
+        "code": "SAVE10",
+        "discount_percent": 10,
+        "max_discount": 100,
+        "min_order": 199,
+        "active": true,
+        "is_simulated": true
+      }
+    ],
+    "reviews": [
+      {
+        "rating": 4,
+        "comment": "Good taste and portion size.",
+        "is_simulated": true
+      },
+      {
+        "rating": 4,
+        "comment": "Food was packed neatly.",
+        "is_simulated": true
+      },
+      {
+        "rating": 5,
+        "comment": "Enjoyed the food and packaging.",
+        "is_simulated": true
+      }
+    ]
+  },
+  {
+    "restaurant_id": "R037",
+    "review_count": 331,
+    "delivery_fee": 20,
+    "packaging_fee": 10,
+    "minimum_order": 99,
+    "group_order_enabled": true,
+    "image": null,
+    "is_simulated": true,
+    "offers": [
+      {
+        "code": "SAVE20",
+        "discount_percent": 20,
+        "max_discount": 50,
+        "min_order": 199,
+        "active": true,
+        "is_simulated": true
+      }
+    ],
+    "reviews": [
+      {
+        "rating": 3,
+        "comment": "Average experience.",
+        "is_simulated": true
+      },
+      {
+        "rating": 4,
+        "comment": "Food was packed neatly.",
+        "is_simulated": true
+      },
+      {
+        "rating": 5,
+        "comment": "Would order again.",
+        "is_simulated": true
+      }
+    ]
+  },
+  {
+    "restaurant_id": "R038",
+    "review_count": 82,
+    "delivery_fee": 40,
+    "packaging_fee": 10,
+    "minimum_order": 149,
+    "group_order_enabled": true,
+    "image": null,
+    "is_simulated": true,
+    "offers": [
+      {
+        "code": "SAVE30",
+        "discount_percent": 30,
+        "max_discount": 50,
+        "min_order": 199,
+        "active": true,
+        "is_simulated": true
+      }
+    ],
+    "reviews": [
+      {
+        "rating": 4,
+        "comment": "Good taste and portion size.",
+        "is_simulated": true
+      },
+      {
+        "rating": 4,
+        "comment": "Food was packed neatly.",
+        "is_simulated": true
+      },
+      {
+        "rating": 5,
+        "comment": "Enjoyed the food and packaging.",
+        "is_simulated": true
+      }
+    ]
+  },
+  {
+    "restaurant_id": "R039",
+    "review_count": 2316,
+    "delivery_fee": 20,
+    "packaging_fee": 10,
+    "minimum_order": 99,
+    "group_order_enabled": true,
+    "image": null,
+    "is_simulated": true,
+    "offers": [
+      {
+        "code": "SAVE10",
+        "discount_percent": 10,
+        "max_discount": 100,
+        "min_order": 199,
+        "active": false,
+        "is_simulated": true
+      }
+    ],
+    "reviews": [
+      {
+        "rating": 4,
+        "comment": "Good taste and portion size.",
+        "is_simulated": true
+      },
+      {
+        "rating": 4,
+        "comment": "Food was packed neatly.",
+        "is_simulated": true
+      },
+      {
+        "rating": 5,
+        "comment": "Enjoyed the food and packaging.",
+        "is_simulated": true
+      }
+    ]
+  },
+  {
+    "restaurant_id": "R040",
+    "review_count": 2120,
+    "delivery_fee": 30,
+    "packaging_fee": 10,
+    "minimum_order": 0,
+    "group_order_enabled": true,
+    "image": null,
+    "is_simulated": true,
+    "offers": [
+      {
+        "code": "SAVE20",
+        "discount_percent": 20,
+        "max_discount": 50,
+        "min_order": 199,
+        "active": true,
+        "is_simulated": true
+      }
+    ],
+    "reviews": [
+      {
+        "rating": 3,
+        "comment": "Average experience.",
+        "is_simulated": true
+      },
+      {
+        "rating": 4,
+        "comment": "Food was packed neatly.",
+        "is_simulated": true
+      },
+      {
+        "rating": 5,
+        "comment": "Enjoyed the food and packaging.",
+        "is_simulated": true
+      }
+    ]
+  },
+  {
+    "restaurant_id": "R041",
+    "review_count": 1416,
+    "delivery_fee": 20,
+    "packaging_fee": 10,
+    "minimum_order": 0,
+    "group_order_enabled": true,
+    "image": null,
+    "is_simulated": true,
+    "offers": [
+      {
+        "code": "SAVE10",
+        "discount_percent": 10,
+        "max_discount": 100,
+        "min_order": 199,
+        "active": true,
+        "is_simulated": true
+      }
+    ],
+    "reviews": [
+      {
+        "rating": 3,
+        "comment": "Average experience.",
+        "is_simulated": true
+      },
+      {
+        "rating": 5,
+        "comment": "Would order again.",
+        "is_simulated": true
+      },
+      {
+        "rating": 4,
+        "comment": "Food was packed neatly.",
+        "is_simulated": true
+      }
+    ]
+  },
+  {
+    "restaurant_id": "R042",
+    "review_count": 508,
+    "delivery_fee": 15,
+    "packaging_fee": 5,
+    "minimum_order": 149,
+    "group_order_enabled": true,
+    "image": null,
+    "is_simulated": true,
+    "offers": [
+      {
+        "code": "SAVE10",
+        "discount_percent": 10,
+        "max_discount": 50,
+        "min_order": 199,
+        "active": true,
+        "is_simulated": true
+      }
+    ],
+    "reviews": [
+      {
+        "rating": 4,
+        "comment": "Food was packed neatly.",
+        "is_simulated": true
+      },
+      {
+        "rating": 4,
+        "comment": "Good taste and portion size.",
+        "is_simulated": true
+      },
+      {
+        "rating": 3,
+        "comment": "Average experience.",
+        "is_simulated": true
+      }
+    ]
+  },
+  {
+    "restaurant_id": "R043",
+    "review_count": 221,
+    "delivery_fee": 25,
+    "packaging_fee": 10,
+    "minimum_order": 0,
+    "group_order_enabled": true,
+    "image": null,
+    "is_simulated": true,
+    "offers": [
+      {
+        "code": "SAVE15",
+        "discount_percent": 15,
+        "max_discount": 75,
+        "min_order": 199,
+        "active": true,
+        "is_simulated": true
+      }
+    ],
+    "reviews": [
+      {
+        "rating": 4,
+        "comment": "Good taste and portion size.",
+        "is_simulated": true
+      },
+      {
+        "rating": 5,
+        "comment": "Would order again.",
+        "is_simulated": true
+      },
+      {
+        "rating": 4,
+        "comment": "Food was packed neatly.",
+        "is_simulated": true
+      }
+    ]
+  },
+  {
+    "restaurant_id": "R044",
+    "review_count": 1498,
+    "delivery_fee": 40,
+    "packaging_fee": 15,
+    "minimum_order": 149,
+    "group_order_enabled": true,
+    "image": null,
+    "is_simulated": true,
+    "offers": [
+      {
+        "code": "SAVE10",
+        "discount_percent": 10,
+        "max_discount": 100,
+        "min_order": 199,
+        "active": true,
+        "is_simulated": true
+      }
+    ],
+    "reviews": [
+      {
+        "rating": 4,
+        "comment": "Good taste and portion size.",
+        "is_simulated": true
+      },
+      {
+        "rating": 5,
+        "comment": "Would order again.",
+        "is_simulated": true
+      },
+      {
+        "rating": 5,
+        "comment": "Enjoyed the food and packaging.",
+        "is_simulated": true
+      }
+    ]
+  },
+  {
+    "restaurant_id": "R045",
+    "review_count": 1738,
+    "delivery_fee": 15,
+    "packaging_fee": 5,
+    "minimum_order": 149,
+    "group_order_enabled": true,
+    "image": null,
+    "is_simulated": true,
+    "offers": [
+      {
+        "code": "SAVE15",
+        "discount_percent": 15,
+        "max_discount": 75,
+        "min_order": 199,
+        "active": true,
+        "is_simulated": true
+      }
+    ],
+    "reviews": [
+      {
+        "rating": 3,
+        "comment": "Average experience.",
+        "is_simulated": true
+      },
+      {
+        "rating": 4,
+        "comment": "Good taste and portion size.",
+        "is_simulated": true
+      },
+      {
+        "rating": 5,
+        "comment": "Would order again.",
+        "is_simulated": true
+      }
+    ]
+  },
+  {
+    "restaurant_id": "R046",
+    "review_count": 492,
+    "delivery_fee": 30,
+    "packaging_fee": 0,
+    "minimum_order": 99,
+    "group_order_enabled": true,
+    "image": null,
+    "is_simulated": true,
+    "offers": [
+      {
+        "code": "SAVE15",
+        "discount_percent": 15,
+        "max_discount": 50,
+        "min_order": 199,
+        "active": true,
+        "is_simulated": true
+      }
+    ],
+    "reviews": [
+      {
+        "rating": 4,
+        "comment": "Good taste and portion size.",
+        "is_simulated": true
+      },
+      {
+        "rating": 3,
+        "comment": "Average experience.",
+        "is_simulated": true
+      },
+      {
+        "rating": 5,
+        "comment": "Would order again.",
+        "is_simulated": true
+      }
+    ]
+  },
+  {
+    "restaurant_id": "R047",
+    "review_count": 982,
+    "delivery_fee": 20,
+    "packaging_fee": 0,
+    "minimum_order": 149,
+    "group_order_enabled": true,
+    "image": null,
+    "is_simulated": true,
+    "offers": [
+      {
+        "code": "SAVE20",
+        "discount_percent": 20,
+        "max_discount": 50,
+        "min_order": 199,
+        "active": true,
+        "is_simulated": true
+      }
+    ],
+    "reviews": [
+      {
+        "rating": 3,
+        "comment": "Average experience.",
+        "is_simulated": true
+      },
+      {
+        "rating": 4,
+        "comment": "Food was packed neatly.",
+        "is_simulated": true
+      },
+      {
+        "rating": 4,
+        "comment": "Good taste and portion size.",
+        "is_simulated": true
+      }
+    ]
+  },
+  {
+    "restaurant_id": "R048",
+    "review_count": 1193,
+    "delivery_fee": 25,
+    "packaging_fee": 15,
+    "minimum_order": 149,
+    "group_order_enabled": true,
+    "image": null,
+    "is_simulated": true,
+    "offers": [
+      {
+        "code": "SAVE10",
+        "discount_percent": 10,
+        "max_discount": 100,
+        "min_order": 199,
+        "active": true,
+        "is_simulated": true
+      }
+    ],
+    "reviews": [
+      {
+        "rating": 4,
+        "comment": "Food was packed neatly.",
+        "is_simulated": true
+      },
+      {
+        "rating": 5,
+        "comment": "Enjoyed the food and packaging.",
+        "is_simulated": true
+      },
+      {
+        "rating": 3,
+        "comment": "Average experience.",
+        "is_simulated": true
+      }
+    ]
+  },
+  {
+    "restaurant_id": "R049",
+    "review_count": 781,
+    "delivery_fee": 40,
+    "packaging_fee": 10,
+    "minimum_order": 0,
+    "group_order_enabled": true,
+    "image": null,
+    "is_simulated": true,
+    "offers": [
+      {
+        "code": "SAVE20",
+        "discount_percent": 20,
+        "max_discount": 50,
+        "min_order": 199,
+        "active": true,
+        "is_simulated": true
+      }
+    ],
+    "reviews": [
+      {
+        "rating": 5,
+        "comment": "Would order again.",
+        "is_simulated": true
+      },
+      {
+        "rating": 3,
+        "comment": "Average experience.",
+        "is_simulated": true
+      },
+      {
+        "rating": 4,
+        "comment": "Good taste and portion size.",
+        "is_simulated": true
+      }
+    ]
+  },
+  {
+    "restaurant_id": "R050",
+    "review_count": 1837,
+    "delivery_fee": 40,
+    "packaging_fee": 0,
+    "minimum_order": 99,
+    "group_order_enabled": true,
+    "image": null,
+    "is_simulated": true,
+    "offers": [
+      {
+        "code": "SAVE20",
+        "discount_percent": 20,
+        "max_discount": 100,
+        "min_order": 199,
+        "active": true,
+        "is_simulated": true
+      }
+    ],
+    "reviews": [
+      {
+        "rating": 4,
+        "comment": "Good taste and portion size.",
+        "is_simulated": true
+      },
+      {
+        "rating": 4,
+        "comment": "Food was packed neatly.",
+        "is_simulated": true
+      },
+      {
+        "rating": 5,
+        "comment": "Enjoyed the food and packaging.",
+        "is_simulated": true
+      }
+    ]
+  },
+  {
+    "restaurant_id": "R051",
+    "review_count": 56,
+    "delivery_fee": 40,
+    "packaging_fee": 5,
+    "minimum_order": 99,
+    "group_order_enabled": true,
+    "image": null,
+    "is_simulated": true,
+    "offers": [
+      {
+        "code": "SAVE25",
+        "discount_percent": 25,
+        "max_discount": 75,
+        "min_order": 199,
+        "active": true,
+        "is_simulated": true
+      }
+    ],
+    "reviews": [
+      {
+        "rating": 5,
+        "comment": "Enjoyed the food and packaging.",
+        "is_simulated": true
+      },
+      {
+        "rating": 4,
+        "comment": "Food was packed neatly.",
+        "is_simulated": true
+      },
+      {
+        "rating": 3,
+        "comment": "Average experience.",
+        "is_simulated": true
+      }
+    ]
+  },
+  {
+    "restaurant_id": "R052",
+    "review_count": 560,
+    "delivery_fee": 25,
+    "packaging_fee": 10,
+    "minimum_order": 149,
+    "group_order_enabled": true,
+    "image": null,
+    "is_simulated": true,
+    "offers": [
+      {
+        "code": "SAVE20",
+        "discount_percent": 20,
+        "max_discount": 75,
+        "min_order": 199,
+        "active": false,
+        "is_simulated": true
+      }
+    ],
+    "reviews": [
+      {
+        "rating": 4,
+        "comment": "Food was packed neatly.",
+        "is_simulated": true
+      },
+      {
+        "rating": 3,
+        "comment": "Average experience.",
+        "is_simulated": true
+      },
+      {
+        "rating": 5,
+        "comment": "Would order again.",
+        "is_simulated": true
+      }
+    ]
+  },
+  {
+    "restaurant_id": "R053",
+    "review_count": 2320,
+    "delivery_fee": 20,
+    "packaging_fee": 5,
+    "minimum_order": 99,
+    "group_order_enabled": true,
+    "image": null,
+    "is_simulated": true,
+    "offers": [
+      {
+        "code": "SAVE20",
+        "discount_percent": 20,
+        "max_discount": 100,
+        "min_order": 199,
+        "active": true,
+        "is_simulated": true
+      }
+    ],
+    "reviews": [
+      {
+        "rating": 3,
+        "comment": "Average experience.",
+        "is_simulated": true
+      },
+      {
+        "rating": 4,
+        "comment": "Good taste and portion size.",
+        "is_simulated": true
+      },
+      {
+        "rating": 4,
+        "comment": "Food was packed neatly.",
+        "is_simulated": true
+      }
+    ]
+  },
+  {
+    "restaurant_id": "R054",
+    "review_count": 1282,
+    "delivery_fee": 30,
+    "packaging_fee": 0,
+    "minimum_order": 99,
+    "group_order_enabled": true,
+    "image": null,
+    "is_simulated": true,
+    "offers": [
+      {
+        "code": "SAVE30",
+        "discount_percent": 30,
+        "max_discount": 75,
+        "min_order": 199,
+        "active": true,
+        "is_simulated": true
+      }
+    ],
+    "reviews": [
+      {
+        "rating": 4,
+        "comment": "Good taste and portion size.",
+        "is_simulated": true
+      },
+      {
+        "rating": 3,
+        "comment": "Average experience.",
+        "is_simulated": true
+      },
+      {
+        "rating": 4,
+        "comment": "Food was packed neatly.",
+        "is_simulated": true
+      }
+    ]
+  },
+  {
+    "restaurant_id": "R055",
+    "review_count": 1369,
+    "delivery_fee": 30,
+    "packaging_fee": 15,
+    "minimum_order": 99,
+    "group_order_enabled": true,
+    "image": null,
+    "is_simulated": true,
+    "offers": [
+      {
+        "code": "SAVE30",
+        "discount_percent": 30,
+        "max_discount": 100,
+        "min_order": 199,
+        "active": true,
+        "is_simulated": true
+      }
+    ],
+    "reviews": [
+      {
+        "rating": 4,
+        "comment": "Good taste and portion size.",
+        "is_simulated": true
+      },
+      {
+        "rating": 3,
+        "comment": "Average experience.",
+        "is_simulated": true
+      },
+      {
+        "rating": 4,
+        "comment": "Food was packed neatly.",
+        "is_simulated": true
+      }
+    ]
+  },
+  {
+    "restaurant_id": "R056",
+    "review_count": 397,
+    "delivery_fee": 25,
+    "packaging_fee": 10,
+    "minimum_order": 0,
+    "group_order_enabled": true,
+    "image": null,
+    "is_simulated": true,
+    "offers": [
+      {
+        "code": "SAVE15",
+        "discount_percent": 15,
+        "max_discount": 50,
+        "min_order": 199,
+        "active": true,
+        "is_simulated": true
+      }
+    ],
+    "reviews": [
+      {
+        "rating": 4,
+        "comment": "Food was packed neatly.",
+        "is_simulated": true
+      },
+      {
+        "rating": 4,
+        "comment": "Good taste and portion size.",
+        "is_simulated": true
+      },
+      {
+        "rating": 5,
+        "comment": "Enjoyed the food and packaging.",
+        "is_simulated": true
+      }
+    ]
+  },
+  {
+    "restaurant_id": "R057",
+    "review_count": 150,
+    "delivery_fee": 15,
+    "packaging_fee": 5,
+    "minimum_order": 99,
+    "group_order_enabled": true,
+    "image": null,
+    "is_simulated": true,
+    "offers": [
+      {
+        "code": "SAVE15",
+        "discount_percent": 15,
+        "max_discount": 100,
+        "min_order": 199,
+        "active": true,
+        "is_simulated": true
+      }
+    ],
+    "reviews": [
+      {
+        "rating": 5,
+        "comment": "Enjoyed the food and packaging.",
+        "is_simulated": true
+      },
+      {
+        "rating": 3,
+        "comment": "Average experience.",
+        "is_simulated": true
+      },
+      {
+        "rating": 4,
+        "comment": "Good taste and portion size.",
+        "is_simulated": true
+      }
+    ]
+  },
+  {
+    "restaurant_id": "R058",
+    "review_count": 846,
+    "delivery_fee": 30,
+    "packaging_fee": 15,
+    "minimum_order": 99,
+    "group_order_enabled": true,
+    "image": null,
+    "is_simulated": true,
+    "offers": [
+      {
+        "code": "SAVE30",
+        "discount_percent": 30,
+        "max_discount": 50,
+        "min_order": 199,
+        "active": true,
+        "is_simulated": true
+      }
+    ],
+    "reviews": [
+      {
+        "rating": 4,
+        "comment": "Good taste and portion size.",
+        "is_simulated": true
+      },
+      {
+        "rating": 5,
+        "comment": "Enjoyed the food and packaging.",
+        "is_simulated": true
+      },
+      {
+        "rating": 3,
+        "comment": "Average experience.",
+        "is_simulated": true
+      }
+    ]
+  },
+  {
+    "restaurant_id": "R059",
+    "review_count": 946,
+    "delivery_fee": 20,
+    "packaging_fee": 15,
+    "minimum_order": 0,
+    "group_order_enabled": true,
+    "image": null,
+    "is_simulated": true,
+    "offers": [
+      {
+        "code": "SAVE25",
+        "discount_percent": 25,
+        "max_discount": 100,
+        "min_order": 199,
+        "active": true,
+        "is_simulated": true
+      }
+    ],
+    "reviews": [
+      {
+        "rating": 4,
+        "comment": "Good taste and portion size.",
+        "is_simulated": true
+      },
+      {
+        "rating": 5,
+        "comment": "Enjoyed the food and packaging.",
+        "is_simulated": true
+      },
+      {
+        "rating": 5,
+        "comment": "Would order again.",
+        "is_simulated": true
+      }
+    ]
+  },
+  {
+    "restaurant_id": "R060",
+    "review_count": 1953,
+    "delivery_fee": 40,
+    "packaging_fee": 10,
+    "minimum_order": 99,
+    "group_order_enabled": true,
+    "image": null,
+    "is_simulated": true,
+    "offers": [
+      {
+        "code": "SAVE15",
+        "discount_percent": 15,
+        "max_discount": 100,
+        "min_order": 199,
+        "active": true,
+        "is_simulated": true
+      }
+    ],
+    "reviews": [
+      {
+        "rating": 5,
+        "comment": "Would order again.",
+        "is_simulated": true
+      },
+      {
+        "rating": 3,
+        "comment": "Average experience.",
+        "is_simulated": true
+      },
+      {
+        "rating": 4,
+        "comment": "Food was packed neatly.",
+        "is_simulated": true
+      }
+    ]
+  },
+  {
+    "restaurant_id": "R061",
+    "review_count": 701,
+    "delivery_fee": 30,
+    "packaging_fee": 15,
+    "minimum_order": 99,
+    "group_order_enabled": true,
+    "image": null,
+    "is_simulated": true,
+    "offers": [
+      {
+        "code": "SAVE25",
+        "discount_percent": 25,
+        "max_discount": 50,
+        "min_order": 199,
+        "active": true,
+        "is_simulated": true
+      }
+    ],
+    "reviews": [
+      {
+        "rating": 4,
+        "comment": "Food was packed neatly.",
+        "is_simulated": true
+      },
+      {
+        "rating": 3,
+        "comment": "Average experience.",
+        "is_simulated": true
+      },
+      {
+        "rating": 5,
+        "comment": "Would order again.",
+        "is_simulated": true
+      }
+    ]
+  },
+  {
+    "restaurant_id": "R062",
+    "review_count": 1174,
+    "delivery_fee": 30,
+    "packaging_fee": 0,
+    "minimum_order": 149,
+    "group_order_enabled": true,
+    "image": null,
+    "is_simulated": true,
+    "offers": [
+      {
+        "code": "SAVE15",
+        "discount_percent": 15,
+        "max_discount": 75,
+        "min_order": 199,
+        "active": true,
+        "is_simulated": true
+      }
+    ],
+    "reviews": [
+      {
+        "rating": 4,
+        "comment": "Good taste and portion size.",
+        "is_simulated": true
+      },
+      {
+        "rating": 4,
+        "comment": "Food was packed neatly.",
+        "is_simulated": true
+      },
+      {
+        "rating": 5,
+        "comment": "Would order again.",
+        "is_simulated": true
+      }
+    ]
+  },
+  {
+    "restaurant_id": "R063",
+    "review_count": 2262,
+    "delivery_fee": 15,
+    "packaging_fee": 5,
+    "minimum_order": 0,
+    "group_order_enabled": true,
+    "image": null,
+    "is_simulated": true,
+    "offers": [
+      {
+        "code": "SAVE20",
+        "discount_percent": 20,
+        "max_discount": 50,
+        "min_order": 199,
+        "active": true,
+        "is_simulated": true
+      }
+    ],
+    "reviews": [
+      {
+        "rating": 3,
+        "comment": "Average experience.",
+        "is_simulated": true
+      },
+      {
+        "rating": 4,
+        "comment": "Good taste and portion size.",
+        "is_simulated": true
+      },
+      {
+        "rating": 4,
+        "comment": "Food was packed neatly.",
+        "is_simulated": true
+      }
+    ]
+  },
+  {
+    "restaurant_id": "R064",
+    "review_count": 313,
+    "delivery_fee": 30,
+    "packaging_fee": 15,
+    "minimum_order": 99,
+    "group_order_enabled": true,
+    "image": null,
+    "is_simulated": true,
+    "offers": [
+      {
+        "code": "SAVE15",
+        "discount_percent": 15,
+        "max_discount": 100,
+        "min_order": 199,
+        "active": true,
+        "is_simulated": true
+      }
+    ],
+    "reviews": [
+      {
+        "rating": 3,
+        "comment": "Average experience.",
+        "is_simulated": true
+      },
+      {
+        "rating": 5,
+        "comment": "Would order again.",
+        "is_simulated": true
+      },
+      {
+        "rating": 5,
+        "comment": "Enjoyed the food and packaging.",
+        "is_simulated": true
+      }
+    ]
+  },
+  {
+    "restaurant_id": "R065",
+    "review_count": 1770,
+    "delivery_fee": 30,
+    "packaging_fee": 0,
+    "minimum_order": 149,
+    "group_order_enabled": true,
+    "image": null,
+    "is_simulated": true,
+    "offers": [
+      {
+        "code": "SAVE15",
+        "discount_percent": 15,
+        "max_discount": 75,
+        "min_order": 199,
+        "active": false,
+        "is_simulated": true
+      }
+    ],
+    "reviews": [
+      {
+        "rating": 3,
+        "comment": "Average experience.",
+        "is_simulated": true
+      },
+      {
+        "rating": 5,
+        "comment": "Enjoyed the food and packaging.",
+        "is_simulated": true
+      },
+      {
+        "rating": 4,
+        "comment": "Good taste and portion size.",
+        "is_simulated": true
+      }
+    ]
+  },
+  {
+    "restaurant_id": "R066",
+    "review_count": 1647,
+    "delivery_fee": 30,
+    "packaging_fee": 5,
+    "minimum_order": 99,
+    "group_order_enabled": true,
+    "image": null,
+    "is_simulated": true,
+    "offers": [
+      {
+        "code": "SAVE20",
+        "discount_percent": 20,
+        "max_discount": 50,
+        "min_order": 199,
+        "active": true,
+        "is_simulated": true
+      }
+    ],
+    "reviews": [
+      {
+        "rating": 4,
+        "comment": "Food was packed neatly.",
+        "is_simulated": true
+      },
+      {
+        "rating": 3,
+        "comment": "Average experience.",
+        "is_simulated": true
+      },
+      {
+        "rating": 4,
+        "comment": "Good taste and portion size.",
+        "is_simulated": true
+      }
+    ]
+  },
+  {
+    "restaurant_id": "R067",
+    "review_count": 1642,
+    "delivery_fee": 25,
+    "packaging_fee": 15,
+    "minimum_order": 149,
+    "group_order_enabled": true,
+    "image": null,
+    "is_simulated": true,
+    "offers": [
+      {
+        "code": "SAVE10",
+        "discount_percent": 10,
+        "max_discount": 50,
+        "min_order": 199,
+        "active": true,
+        "is_simulated": true
+      }
+    ],
+    "reviews": [
+      {
+        "rating": 3,
+        "comment": "Average experience.",
+        "is_simulated": true
+      },
+      {
+        "rating": 4,
+        "comment": "Good taste and portion size.",
+        "is_simulated": true
+      },
+      {
+        "rating": 4,
+        "comment": "Food was packed neatly.",
+        "is_simulated": true
+      }
+    ]
+  },
+  {
+    "restaurant_id": "R068",
+    "review_count": 160,
+    "delivery_fee": 30,
+    "packaging_fee": 0,
+    "minimum_order": 0,
+    "group_order_enabled": true,
+    "image": null,
+    "is_simulated": true,
+    "offers": [
+      {
+        "code": "SAVE30",
+        "discount_percent": 30,
+        "max_discount": 100,
+        "min_order": 199,
+        "active": true,
+        "is_simulated": true
+      }
+    ],
+    "reviews": [
+      {
+        "rating": 3,
+        "comment": "Average experience.",
+        "is_simulated": true
+      },
+      {
+        "rating": 4,
+        "comment": "Good taste and portion size.",
+        "is_simulated": true
+      },
+      {
+        "rating": 5,
+        "comment": "Would order again.",
+        "is_simulated": true
+      }
+    ]
+  },
+  {
+    "restaurant_id": "R069",
+    "review_count": 255,
+    "delivery_fee": 25,
+    "packaging_fee": 15,
+    "minimum_order": 99,
+    "group_order_enabled": true,
+    "image": null,
+    "is_simulated": true,
+    "offers": [
+      {
+        "code": "SAVE15",
+        "discount_percent": 15,
+        "max_discount": 50,
+        "min_order": 199,
+        "active": true,
+        "is_simulated": true
+      }
+    ],
+    "reviews": [
+      {
+        "rating": 3,
+        "comment": "Average experience.",
+        "is_simulated": true
+      },
+      {
+        "rating": 4,
+        "comment": "Food was packed neatly.",
+        "is_simulated": true
+      },
+      {
+        "rating": 4,
+        "comment": "Good taste and portion size.",
+        "is_simulated": true
+      }
+    ]
+  },
+  {
+    "restaurant_id": "R070",
+    "review_count": 1189,
+    "delivery_fee": 30,
+    "packaging_fee": 10,
+    "minimum_order": 0,
+    "group_order_enabled": true,
+    "image": null,
+    "is_simulated": true,
+    "offers": [
+      {
+        "code": "SAVE25",
+        "discount_percent": 25,
+        "max_discount": 75,
+        "min_order": 199,
+        "active": true,
+        "is_simulated": true
+      }
+    ],
+    "reviews": [
+      {
+        "rating": 5,
+        "comment": "Enjoyed the food and packaging.",
+        "is_simulated": true
+      },
+      {
+        "rating": 5,
+        "comment": "Would order again.",
+        "is_simulated": true
+      },
+      {
+        "rating": 4,
+        "comment": "Good taste and portion size.",
+        "is_simulated": true
+      }
+    ]
+  },
+  {
+    "restaurant_id": "R071",
+    "review_count": 331,
+    "delivery_fee": 15,
+    "packaging_fee": 0,
+    "minimum_order": 0,
+    "group_order_enabled": true,
+    "image": null,
+    "is_simulated": true,
+    "offers": [
+      {
+        "code": "SAVE15",
+        "discount_percent": 15,
+        "max_discount": 50,
+        "min_order": 199,
+        "active": true,
+        "is_simulated": true
+      }
+    ],
+    "reviews": [
+      {
+        "rating": 5,
+        "comment": "Enjoyed the food and packaging.",
+        "is_simulated": true
+      },
+      {
+        "rating": 4,
+        "comment": "Good taste and portion size.",
+        "is_simulated": true
+      },
+      {
+        "rating": 5,
+        "comment": "Would order again.",
+        "is_simulated": true
+      }
+    ]
+  },
+  {
+    "restaurant_id": "R072",
+    "review_count": 1989,
+    "delivery_fee": 15,
+    "packaging_fee": 5,
+    "minimum_order": 99,
+    "group_order_enabled": true,
+    "image": null,
+    "is_simulated": true,
+    "offers": [
+      {
+        "code": "SAVE15",
+        "discount_percent": 15,
+        "max_discount": 100,
+        "min_order": 199,
+        "active": true,
+        "is_simulated": true
+      }
+    ],
+    "reviews": [
+      {
+        "rating": 4,
+        "comment": "Food was packed neatly.",
+        "is_simulated": true
+      },
+      {
+        "rating": 5,
+        "comment": "Would order again.",
+        "is_simulated": true
+      },
+      {
+        "rating": 5,
+        "comment": "Enjoyed the food and packaging.",
+        "is_simulated": true
+      }
+    ]
+  },
+  {
+    "restaurant_id": "R073",
+    "review_count": 519,
+    "delivery_fee": 20,
+    "packaging_fee": 10,
+    "minimum_order": 0,
+    "group_order_enabled": true,
+    "image": null,
+    "is_simulated": true,
+    "offers": [
+      {
+        "code": "SAVE30",
+        "discount_percent": 30,
+        "max_discount": 100,
+        "min_order": 199,
+        "active": true,
+        "is_simulated": true
+      }
+    ],
+    "reviews": [
+      {
+        "rating": 5,
+        "comment": "Enjoyed the food and packaging.",
+        "is_simulated": true
+      },
+      {
+        "rating": 4,
+        "comment": "Food was packed neatly.",
+        "is_simulated": true
+      },
+      {
+        "rating": 3,
+        "comment": "Average experience.",
+        "is_simulated": true
+      }
+    ]
+  },
+  {
+    "restaurant_id": "R074",
+    "review_count": 1674,
+    "delivery_fee": 20,
+    "packaging_fee": 0,
+    "minimum_order": 149,
+    "group_order_enabled": true,
+    "image": null,
+    "is_simulated": true,
+    "offers": [
+      {
+        "code": "SAVE25",
+        "discount_percent": 25,
+        "max_discount": 100,
+        "min_order": 199,
+        "active": true,
+        "is_simulated": true
+      }
+    ],
+    "reviews": [
+      {
+        "rating": 4,
+        "comment": "Good taste and portion size.",
+        "is_simulated": true
+      },
+      {
+        "rating": 5,
+        "comment": "Enjoyed the food and packaging.",
+        "is_simulated": true
+      },
+      {
+        "rating": 4,
+        "comment": "Food was packed neatly.",
+        "is_simulated": true
+      }
+    ]
+  },
+  {
+    "restaurant_id": "R075",
+    "review_count": 545,
+    "delivery_fee": 40,
+    "packaging_fee": 0,
+    "minimum_order": 99,
+    "group_order_enabled": true,
+    "image": null,
+    "is_simulated": true,
+    "offers": [
+      {
+        "code": "SAVE20",
+        "discount_percent": 20,
+        "max_discount": 100,
+        "min_order": 199,
+        "active": true,
+        "is_simulated": true
+      }
+    ],
+    "reviews": [
+      {
+        "rating": 3,
+        "comment": "Average experience.",
+        "is_simulated": true
+      },
+      {
+        "rating": 4,
+        "comment": "Food was packed neatly.",
+        "is_simulated": true
+      },
+      {
+        "rating": 5,
+        "comment": "Enjoyed the food and packaging.",
+        "is_simulated": true
+      }
+    ]
+  },
+  {
+    "restaurant_id": "R076",
+    "review_count": 1447,
+    "delivery_fee": 15,
+    "packaging_fee": 15,
+    "minimum_order": 99,
+    "group_order_enabled": true,
+    "image": null,
+    "is_simulated": true,
+    "offers": [
+      {
+        "code": "SAVE30",
+        "discount_percent": 30,
+        "max_discount": 50,
+        "min_order": 199,
+        "active": true,
+        "is_simulated": true
+      }
+    ],
+    "reviews": [
+      {
+        "rating": 3,
+        "comment": "Average experience.",
+        "is_simulated": true
+      },
+      {
+        "rating": 4,
+        "comment": "Food was packed neatly.",
+        "is_simulated": true
+      },
+      {
+        "rating": 5,
+        "comment": "Would order again.",
+        "is_simulated": true
+      }
+    ]
+  },
+  {
+    "restaurant_id": "R077",
+    "review_count": 676,
+    "delivery_fee": 30,
+    "packaging_fee": 5,
+    "minimum_order": 149,
+    "group_order_enabled": true,
+    "image": null,
+    "is_simulated": true,
+    "offers": [
+      {
+        "code": "SAVE25",
+        "discount_percent": 25,
+        "max_discount": 100,
+        "min_order": 199,
+        "active": true,
+        "is_simulated": true
+      }
+    ],
+    "reviews": [
+      {
+        "rating": 4,
+        "comment": "Food was packed neatly.",
+        "is_simulated": true
+      },
+      {
+        "rating": 3,
+        "comment": "Average experience.",
+        "is_simulated": true
+      },
+      {
+        "rating": 4,
+        "comment": "Good taste and portion size.",
+        "is_simulated": true
+      }
+    ]
+  },
+  {
+    "restaurant_id": "R078",
+    "review_count": 2476,
+    "delivery_fee": 25,
+    "packaging_fee": 10,
+    "minimum_order": 0,
+    "group_order_enabled": true,
+    "image": null,
+    "is_simulated": true,
+    "offers": [
+      {
+        "code": "SAVE25",
+        "discount_percent": 25,
+        "max_discount": 50,
+        "min_order": 199,
+        "active": false,
+        "is_simulated": true
+      }
+    ],
+    "reviews": [
+      {
+        "rating": 4,
+        "comment": "Food was packed neatly.",
+        "is_simulated": true
+      },
+      {
+        "rating": 3,
+        "comment": "Average experience.",
+        "is_simulated": true
+      },
+      {
+        "rating": 5,
+        "comment": "Enjoyed the food and packaging.",
+        "is_simulated": true
+      }
+    ]
+  },
+  {
+    "restaurant_id": "R079",
+    "review_count": 2384,
+    "delivery_fee": 40,
+    "packaging_fee": 15,
+    "minimum_order": 99,
+    "group_order_enabled": true,
+    "image": null,
+    "is_simulated": true,
+    "offers": [
+      {
+        "code": "SAVE25",
+        "discount_percent": 25,
+        "max_discount": 50,
+        "min_order": 199,
+        "active": true,
+        "is_simulated": true
+      }
+    ],
+    "reviews": [
+      {
+        "rating": 3,
+        "comment": "Average experience.",
+        "is_simulated": true
+      },
+      {
+        "rating": 4,
+        "comment": "Food was packed neatly.",
+        "is_simulated": true
+      },
+      {
+        "rating": 5,
+        "comment": "Enjoyed the food and packaging.",
+        "is_simulated": true
+      }
+    ]
+  },
+  {
+    "restaurant_id": "R080",
+    "review_count": 918,
+    "delivery_fee": 25,
+    "packaging_fee": 10,
+    "minimum_order": 99,
+    "group_order_enabled": true,
+    "image": null,
+    "is_simulated": true,
+    "offers": [
+      {
+        "code": "SAVE25",
+        "discount_percent": 25,
+        "max_discount": 75,
+        "min_order": 199,
+        "active": true,
+        "is_simulated": true
+      }
+    ],
+    "reviews": [
+      {
+        "rating": 5,
+        "comment": "Would order again.",
+        "is_simulated": true
+      },
+      {
+        "rating": 4,
+        "comment": "Food was packed neatly.",
+        "is_simulated": true
+      },
+      {
+        "rating": 3,
+        "comment": "Average experience.",
+        "is_simulated": true
+      }
+    ]
+  },
+  {
+    "restaurant_id": "R081",
+    "review_count": 2166,
+    "delivery_fee": 20,
+    "packaging_fee": 0,
+    "minimum_order": 0,
+    "group_order_enabled": true,
+    "image": null,
+    "is_simulated": true,
+    "offers": [
+      {
+        "code": "SAVE10",
+        "discount_percent": 10,
+        "max_discount": 100,
+        "min_order": 199,
+        "active": true,
+        "is_simulated": true
+      }
+    ],
+    "reviews": [
+      {
+        "rating": 3,
+        "comment": "Average experience.",
+        "is_simulated": true
+      },
+      {
+        "rating": 5,
+        "comment": "Would order again.",
+        "is_simulated": true
+      },
+      {
+        "rating": 4,
+        "comment": "Food was packed neatly.",
+        "is_simulated": true
+      }
+    ]
+  },
+  {
+    "restaurant_id": "R082",
+    "review_count": 2000,
+    "delivery_fee": 30,
+    "packaging_fee": 15,
+    "minimum_order": 0,
+    "group_order_enabled": true,
+    "image": null,
+    "is_simulated": true,
+    "offers": [
+      {
+        "code": "SAVE15",
+        "discount_percent": 15,
+        "max_discount": 50,
+        "min_order": 199,
+        "active": true,
+        "is_simulated": true
+      }
+    ],
+    "reviews": [
+      {
+        "rating": 4,
+        "comment": "Food was packed neatly.",
+        "is_simulated": true
+      },
+      {
+        "rating": 4,
+        "comment": "Good taste and portion size.",
+        "is_simulated": true
+      },
+      {
+        "rating": 3,
+        "comment": "Average experience.",
+        "is_simulated": true
+      }
+    ]
+  },
+  {
+    "restaurant_id": "R083",
+    "review_count": 1304,
+    "delivery_fee": 40,
+    "packaging_fee": 10,
+    "minimum_order": 99,
+    "group_order_enabled": true,
+    "image": null,
+    "is_simulated": true,
+    "offers": [
+      {
+        "code": "SAVE15",
+        "discount_percent": 15,
+        "max_discount": 100,
+        "min_order": 199,
+        "active": true,
+        "is_simulated": true
+      }
+    ],
+    "reviews": [
+      {
+        "rating": 5,
+        "comment": "Would order again.",
+        "is_simulated": true
+      },
+      {
+        "rating": 4,
+        "comment": "Food was packed neatly.",
+        "is_simulated": true
+      },
+      {
+        "rating": 4,
+        "comment": "Good taste and portion size.",
+        "is_simulated": true
+      }
+    ]
+  },
+  {
+    "restaurant_id": "R084",
+    "review_count": 1404,
+    "delivery_fee": 25,
+    "packaging_fee": 15,
+    "minimum_order": 99,
+    "group_order_enabled": true,
+    "image": null,
+    "is_simulated": true,
+    "offers": [
+      {
+        "code": "SAVE30",
+        "discount_percent": 30,
+        "max_discount": 75,
+        "min_order": 199,
+        "active": true,
+        "is_simulated": true
+      }
+    ],
+    "reviews": [
+      {
+        "rating": 4,
+        "comment": "Food was packed neatly.",
+        "is_simulated": true
+      },
+      {
+        "rating": 4,
+        "comment": "Good taste and portion size.",
+        "is_simulated": true
+      },
+      {
+        "rating": 5,
+        "comment": "Enjoyed the food and packaging.",
+        "is_simulated": true
+      }
+    ]
+  },
+  {
+    "restaurant_id": "R085",
+    "review_count": 1342,
+    "delivery_fee": 15,
+    "packaging_fee": 5,
+    "minimum_order": 0,
+    "group_order_enabled": true,
+    "image": null,
+    "is_simulated": true,
+    "offers": [
+      {
+        "code": "SAVE15",
+        "discount_percent": 15,
+        "max_discount": 50,
+        "min_order": 199,
+        "active": true,
+        "is_simulated": true
+      }
+    ],
+    "reviews": [
+      {
+        "rating": 3,
+        "comment": "Average experience.",
+        "is_simulated": true
+      },
+      {
+        "rating": 4,
+        "comment": "Food was packed neatly.",
+        "is_simulated": true
+      },
+      {
+        "rating": 5,
+        "comment": "Would order again.",
+        "is_simulated": true
+      }
+    ]
+  },
+  {
+    "restaurant_id": "R086",
+    "review_count": 2198,
+    "delivery_fee": 40,
+    "packaging_fee": 10,
+    "minimum_order": 0,
+    "group_order_enabled": true,
+    "image": null,
+    "is_simulated": true,
+    "offers": [
+      {
+        "code": "SAVE30",
+        "discount_percent": 30,
+        "max_discount": 50,
+        "min_order": 199,
+        "active": true,
+        "is_simulated": true
+      }
+    ],
+    "reviews": [
+      {
+        "rating": 4,
+        "comment": "Food was packed neatly.",
+        "is_simulated": true
+      },
+      {
+        "rating": 4,
+        "comment": "Good taste and portion size.",
+        "is_simulated": true
+      },
+      {
+        "rating": 3,
+        "comment": "Average experience.",
+        "is_simulated": true
+      }
+    ]
+  },
+  {
+    "restaurant_id": "R087",
+    "review_count": 1288,
+    "delivery_fee": 15,
+    "packaging_fee": 5,
+    "minimum_order": 99,
+    "group_order_enabled": true,
+    "image": null,
+    "is_simulated": true,
+    "offers": [
+      {
+        "code": "SAVE15",
+        "discount_percent": 15,
+        "max_discount": 50,
+        "min_order": 199,
+        "active": true,
+        "is_simulated": true
+      }
+    ],
+    "reviews": [
+      {
+        "rating": 5,
+        "comment": "Enjoyed the food and packaging.",
+        "is_simulated": true
+      },
+      {
+        "rating": 4,
+        "comment": "Food was packed neatly.",
+        "is_simulated": true
+      },
+      {
+        "rating": 3,
+        "comment": "Average experience.",
+        "is_simulated": true
+      }
+    ]
+  },
+  {
+    "restaurant_id": "R088",
+    "review_count": 2060,
+    "delivery_fee": 15,
+    "packaging_fee": 0,
+    "minimum_order": 149,
+    "group_order_enabled": true,
+    "image": null,
+    "is_simulated": true,
+    "offers": [
+      {
+        "code": "SAVE15",
+        "discount_percent": 15,
+        "max_discount": 75,
+        "min_order": 199,
+        "active": true,
+        "is_simulated": true
+      }
+    ],
+    "reviews": [
+      {
+        "rating": 3,
+        "comment": "Average experience.",
+        "is_simulated": true
+      },
+      {
+        "rating": 5,
+        "comment": "Would order again.",
+        "is_simulated": true
+      },
+      {
+        "rating": 4,
+        "comment": "Good taste and portion size.",
+        "is_simulated": true
+      }
+    ]
+  },
+  {
+    "restaurant_id": "R089",
+    "review_count": 805,
+    "delivery_fee": 15,
+    "packaging_fee": 10,
+    "minimum_order": 99,
+    "group_order_enabled": true,
+    "image": null,
+    "is_simulated": true,
+    "offers": [
+      {
+        "code": "SAVE20",
+        "discount_percent": 20,
+        "max_discount": 50,
+        "min_order": 199,
+        "active": true,
+        "is_simulated": true
+      }
+    ],
+    "reviews": [
+      {
+        "rating": 5,
+        "comment": "Enjoyed the food and packaging.",
+        "is_simulated": true
+      },
+      {
+        "rating": 3,
+        "comment": "Average experience.",
+        "is_simulated": true
+      },
+      {
+        "rating": 4,
+        "comment": "Good taste and portion size.",
+        "is_simulated": true
+      }
+    ]
+  },
+  {
+    "restaurant_id": "R090",
+    "review_count": 2413,
+    "delivery_fee": 15,
+    "packaging_fee": 5,
+    "minimum_order": 0,
+    "group_order_enabled": true,
+    "image": null,
+    "is_simulated": true,
+    "offers": [
+      {
+        "code": "SAVE10",
+        "discount_percent": 10,
+        "max_discount": 100,
+        "min_order": 199,
+        "active": true,
+        "is_simulated": true
+      }
+    ],
+    "reviews": [
+      {
+        "rating": 4,
+        "comment": "Food was packed neatly.",
+        "is_simulated": true
+      },
+      {
+        "rating": 5,
+        "comment": "Enjoyed the food and packaging.",
+        "is_simulated": true
+      },
+      {
+        "rating": 3,
+        "comment": "Average experience.",
+        "is_simulated": true
+      }
+    ]
+  },
+  {
+    "restaurant_id": "R091",
+    "review_count": 2335,
+    "delivery_fee": 30,
+    "packaging_fee": 5,
+    "minimum_order": 149,
+    "group_order_enabled": true,
+    "image": null,
+    "is_simulated": true,
+    "offers": [
+      {
+        "code": "SAVE10",
+        "discount_percent": 10,
+        "max_discount": 75,
+        "min_order": 199,
+        "active": false,
+        "is_simulated": true
+      }
+    ],
+    "reviews": [
+      {
+        "rating": 3,
+        "comment": "Average experience.",
+        "is_simulated": true
+      },
+      {
+        "rating": 5,
+        "comment": "Would order again.",
+        "is_simulated": true
+      },
+      {
+        "rating": 4,
+        "comment": "Good taste and portion size.",
+        "is_simulated": true
+      }
+    ]
+  },
+  {
+    "restaurant_id": "R092",
+    "review_count": 1806,
+    "delivery_fee": 25,
+    "packaging_fee": 0,
+    "minimum_order": 149,
+    "group_order_enabled": true,
+    "image": null,
+    "is_simulated": true,
+    "offers": [
+      {
+        "code": "SAVE30",
+        "discount_percent": 30,
+        "max_discount": 100,
+        "min_order": 199,
+        "active": true,
+        "is_simulated": true
+      }
+    ],
+    "reviews": [
+      {
+        "rating": 5,
+        "comment": "Enjoyed the food and packaging.",
+        "is_simulated": true
+      },
+      {
+        "rating": 4,
+        "comment": "Good taste and portion size.",
+        "is_simulated": true
+      },
+      {
+        "rating": 4,
+        "comment": "Food was packed neatly.",
+        "is_simulated": true
+      }
+    ]
+  },
+  {
+    "restaurant_id": "R093",
+    "review_count": 1133,
+    "delivery_fee": 15,
+    "packaging_fee": 5,
+    "minimum_order": 0,
+    "group_order_enabled": true,
+    "image": null,
+    "is_simulated": true,
+    "offers": [
+      {
+        "code": "SAVE15",
+        "discount_percent": 15,
+        "max_discount": 50,
+        "min_order": 199,
+        "active": true,
+        "is_simulated": true
+      }
+    ],
+    "reviews": [
+      {
+        "rating": 5,
+        "comment": "Would order again.",
+        "is_simulated": true
+      },
+      {
+        "rating": 5,
+        "comment": "Enjoyed the food and packaging.",
+        "is_simulated": true
+      },
+      {
+        "rating": 3,
+        "comment": "Average experience.",
+        "is_simulated": true
+      }
+    ]
+  },
+  {
+    "restaurant_id": "R094",
+    "review_count": 1723,
+    "delivery_fee": 30,
+    "packaging_fee": 15,
+    "minimum_order": 99,
+    "group_order_enabled": true,
+    "image": null,
+    "is_simulated": true,
+    "offers": [
+      {
+        "code": "SAVE10",
+        "discount_percent": 10,
+        "max_discount": 50,
+        "min_order": 199,
+        "active": true,
+        "is_simulated": true
+      }
+    ],
+    "reviews": [
+      {
+        "rating": 4,
+        "comment": "Good taste and portion size.",
+        "is_simulated": true
+      },
+      {
+        "rating": 4,
+        "comment": "Food was packed neatly.",
+        "is_simulated": true
+      },
+      {
+        "rating": 3,
+        "comment": "Average experience.",
+        "is_simulated": true
+      }
+    ]
+  },
+  {
+    "restaurant_id": "R095",
+    "review_count": 1909,
+    "delivery_fee": 15,
+    "packaging_fee": 5,
+    "minimum_order": 99,
+    "group_order_enabled": true,
+    "image": null,
+    "is_simulated": true,
+    "offers": [
+      {
+        "code": "SAVE20",
+        "discount_percent": 20,
+        "max_discount": 100,
+        "min_order": 199,
+        "active": true,
+        "is_simulated": true
+      }
+    ],
+    "reviews": [
+      {
+        "rating": 5,
+        "comment": "Would order again.",
+        "is_simulated": true
+      },
+      {
+        "rating": 4,
+        "comment": "Good taste and portion size.",
+        "is_simulated": true
+      },
+      {
+        "rating": 3,
+        "comment": "Average experience.",
+        "is_simulated": true
+      }
+    ]
+  },
+  {
+    "restaurant_id": "R096",
+    "review_count": 2280,
+    "delivery_fee": 20,
+    "packaging_fee": 5,
+    "minimum_order": 99,
+    "group_order_enabled": true,
+    "image": null,
+    "is_simulated": true,
+    "offers": [
+      {
+        "code": "SAVE10",
+        "discount_percent": 10,
+        "max_discount": 50,
+        "min_order": 199,
+        "active": true,
+        "is_simulated": true
+      }
+    ],
+    "reviews": [
+      {
+        "rating": 5,
+        "comment": "Enjoyed the food and packaging.",
+        "is_simulated": true
+      },
+      {
+        "rating": 5,
+        "comment": "Would order again.",
+        "is_simulated": true
+      },
+      {
+        "rating": 3,
+        "comment": "Average experience.",
+        "is_simulated": true
+      }
+    ]
+  },
+  {
+    "restaurant_id": "R097",
+    "review_count": 2487,
+    "delivery_fee": 40,
+    "packaging_fee": 10,
+    "minimum_order": 99,
+    "group_order_enabled": true,
+    "image": null,
+    "is_simulated": true,
+    "offers": [
+      {
+        "code": "SAVE20",
+        "discount_percent": 20,
+        "max_discount": 50,
+        "min_order": 199,
+        "active": true,
+        "is_simulated": true
+      }
+    ],
+    "reviews": [
+      {
+        "rating": 3,
+        "comment": "Average experience.",
+        "is_simulated": true
+      },
+      {
+        "rating": 4,
+        "comment": "Food was packed neatly.",
+        "is_simulated": true
+      },
+      {
+        "rating": 5,
+        "comment": "Would order again.",
+        "is_simulated": true
+      }
+    ]
+  },
+  {
+    "restaurant_id": "R098",
+    "review_count": 1165,
+    "delivery_fee": 40,
+    "packaging_fee": 15,
+    "minimum_order": 99,
+    "group_order_enabled": true,
+    "image": null,
+    "is_simulated": true,
+    "offers": [
+      {
+        "code": "SAVE25",
+        "discount_percent": 25,
+        "max_discount": 50,
+        "min_order": 199,
+        "active": true,
+        "is_simulated": true
+      }
+    ],
+    "reviews": [
+      {
+        "rating": 5,
+        "comment": "Would order again.",
+        "is_simulated": true
+      },
+      {
+        "rating": 5,
+        "comment": "Enjoyed the food and packaging.",
+        "is_simulated": true
+      },
+      {
+        "rating": 4,
+        "comment": "Good taste and portion size.",
+        "is_simulated": true
+      }
+    ]
+  },
+  {
+    "restaurant_id": "R099",
+    "review_count": 1075,
+    "delivery_fee": 15,
+    "packaging_fee": 0,
+    "minimum_order": 0,
+    "group_order_enabled": true,
+    "image": null,
+    "is_simulated": true,
+    "offers": [
+      {
+        "code": "SAVE20",
+        "discount_percent": 20,
+        "max_discount": 100,
+        "min_order": 199,
+        "active": true,
+        "is_simulated": true
+      }
+    ],
+    "reviews": [
+      {
+        "rating": 5,
+        "comment": "Would order again.",
+        "is_simulated": true
+      },
+      {
+        "rating": 5,
+        "comment": "Enjoyed the food and packaging.",
+        "is_simulated": true
+      },
+      {
+        "rating": 4,
+        "comment": "Food was packed neatly.",
+        "is_simulated": true
+      }
+    ]
+  },
+  {
+    "restaurant_id": "R100",
+    "review_count": 2410,
+    "delivery_fee": 15,
+    "packaging_fee": 5,
+    "minimum_order": 99,
+    "group_order_enabled": true,
+    "image": null,
+    "is_simulated": true,
+    "offers": [
+      {
+        "code": "SAVE20",
+        "discount_percent": 20,
+        "max_discount": 100,
+        "min_order": 199,
+        "active": true,
+        "is_simulated": true
+      }
+    ],
+    "reviews": [
+      {
+        "rating": 3,
+        "comment": "Average experience.",
+        "is_simulated": true
+      },
+      {
+        "rating": 4,
+        "comment": "Food was packed neatly.",
+        "is_simulated": true
+      },
+      {
+        "rating": 5,
+        "comment": "Enjoyed the food and packaging.",
+        "is_simulated": true
+      }
+    ]
+  },
+  {
+    "restaurant_id": "R101",
+    "review_count": 1835,
+    "delivery_fee": 30,
+    "packaging_fee": 0,
+    "minimum_order": 99,
+    "group_order_enabled": true,
+    "image": null,
+    "is_simulated": true,
+    "offers": [
+      {
+        "code": "SAVE30",
+        "discount_percent": 30,
+        "max_discount": 75,
+        "min_order": 199,
+        "active": true,
+        "is_simulated": true
+      }
+    ],
+    "reviews": [
+      {
+        "rating": 3,
+        "comment": "Average experience.",
+        "is_simulated": true
+      },
+      {
+        "rating": 4,
+        "comment": "Food was packed neatly.",
+        "is_simulated": true
+      },
+      {
+        "rating": 4,
+        "comment": "Good taste and portion size.",
+        "is_simulated": true
+      }
+    ]
+  },
+  {
+    "restaurant_id": "R102",
+    "review_count": 708,
+    "delivery_fee": 25,
+    "packaging_fee": 15,
+    "minimum_order": 149,
+    "group_order_enabled": true,
+    "image": null,
+    "is_simulated": true,
+    "offers": [
+      {
+        "code": "SAVE10",
+        "discount_percent": 10,
+        "max_discount": 75,
+        "min_order": 199,
+        "active": true,
+        "is_simulated": true
+      }
+    ],
+    "reviews": [
+      {
+        "rating": 4,
+        "comment": "Food was packed neatly.",
+        "is_simulated": true
+      },
+      {
+        "rating": 3,
+        "comment": "Average experience.",
+        "is_simulated": true
+      },
+      {
+        "rating": 5,
+        "comment": "Would order again.",
+        "is_simulated": true
+      }
+    ]
+  },
+  {
+    "restaurant_id": "R103",
+    "review_count": 1912,
+    "delivery_fee": 15,
+    "packaging_fee": 10,
+    "minimum_order": 99,
+    "group_order_enabled": true,
+    "image": null,
+    "is_simulated": true,
+    "offers": [
+      {
+        "code": "SAVE10",
+        "discount_percent": 10,
+        "max_discount": 75,
+        "min_order": 199,
+        "active": true,
+        "is_simulated": true
+      }
+    ],
+    "reviews": [
+      {
+        "rating": 5,
+        "comment": "Enjoyed the food and packaging.",
+        "is_simulated": true
+      },
+      {
+        "rating": 3,
+        "comment": "Average experience.",
+        "is_simulated": true
+      },
+      {
+        "rating": 4,
+        "comment": "Food was packed neatly.",
+        "is_simulated": true
+      }
+    ]
+  },
+  {
+    "restaurant_id": "R104",
+    "review_count": 2272,
+    "delivery_fee": 30,
+    "packaging_fee": 15,
+    "minimum_order": 0,
+    "group_order_enabled": true,
+    "image": null,
+    "is_simulated": true,
+    "offers": [
+      {
+        "code": "SAVE10",
+        "discount_percent": 10,
+        "max_discount": 50,
+        "min_order": 199,
+        "active": false,
+        "is_simulated": true
+      }
+    ],
+    "reviews": [
+      {
+        "rating": 5,
+        "comment": "Would order again.",
+        "is_simulated": true
+      },
+      {
+        "rating": 4,
+        "comment": "Food was packed neatly.",
+        "is_simulated": true
+      },
+      {
+        "rating": 3,
+        "comment": "Average experience.",
+        "is_simulated": true
+      }
+    ]
+  },
+  {
+    "restaurant_id": "R105",
+    "review_count": 1860,
+    "delivery_fee": 15,
+    "packaging_fee": 5,
+    "minimum_order": 99,
+    "group_order_enabled": true,
+    "image": null,
+    "is_simulated": true,
+    "offers": [
+      {
+        "code": "SAVE25",
+        "discount_percent": 25,
+        "max_discount": 100,
+        "min_order": 199,
+        "active": true,
+        "is_simulated": true
+      }
+    ],
+    "reviews": [
+      {
+        "rating": 4,
+        "comment": "Good taste and portion size.",
+        "is_simulated": true
+      },
+      {
+        "rating": 4,
+        "comment": "Food was packed neatly.",
+        "is_simulated": true
+      },
+      {
+        "rating": 5,
+        "comment": "Would order again.",
+        "is_simulated": true
+      }
+    ]
+  },
+  {
+    "restaurant_id": "R106",
+    "review_count": 547,
+    "delivery_fee": 15,
+    "packaging_fee": 5,
+    "minimum_order": 149,
+    "group_order_enabled": true,
+    "image": null,
+    "is_simulated": true,
+    "offers": [
+      {
+        "code": "SAVE25",
+        "discount_percent": 25,
+        "max_discount": 50,
+        "min_order": 199,
+        "active": true,
+        "is_simulated": true
+      }
+    ],
+    "reviews": [
+      {
+        "rating": 4,
+        "comment": "Food was packed neatly.",
+        "is_simulated": true
+      },
+      {
+        "rating": 5,
+        "comment": "Enjoyed the food and packaging.",
+        "is_simulated": true
+      },
+      {
+        "rating": 5,
+        "comment": "Would order again.",
+        "is_simulated": true
+      }
+    ]
+  },
+  {
+    "restaurant_id": "R107",
+    "review_count": 431,
+    "delivery_fee": 20,
+    "packaging_fee": 0,
+    "minimum_order": 99,
+    "group_order_enabled": true,
+    "image": null,
+    "is_simulated": true,
+    "offers": [
+      {
+        "code": "SAVE25",
+        "discount_percent": 25,
+        "max_discount": 50,
+        "min_order": 199,
+        "active": true,
+        "is_simulated": true
+      }
+    ],
+    "reviews": [
+      {
+        "rating": 4,
+        "comment": "Good taste and portion size.",
+        "is_simulated": true
+      },
+      {
+        "rating": 3,
+        "comment": "Average experience.",
+        "is_simulated": true
+      },
+      {
+        "rating": 4,
+        "comment": "Food was packed neatly.",
+        "is_simulated": true
+      }
+    ]
+  },
+  {
+    "restaurant_id": "R108",
+    "review_count": 2134,
+    "delivery_fee": 25,
+    "packaging_fee": 15,
+    "minimum_order": 99,
+    "group_order_enabled": true,
+    "image": null,
+    "is_simulated": true,
+    "offers": [
+      {
+        "code": "SAVE20",
+        "discount_percent": 20,
+        "max_discount": 75,
+        "min_order": 199,
+        "active": true,
+        "is_simulated": true
+      }
+    ],
+    "reviews": [
+      {
+        "rating": 4,
+        "comment": "Good taste and portion size.",
+        "is_simulated": true
+      },
+      {
+        "rating": 3,
+        "comment": "Average experience.",
+        "is_simulated": true
+      },
+      {
+        "rating": 4,
+        "comment": "Food was packed neatly.",
+        "is_simulated": true
+      }
+    ]
+  },
+  {
+    "restaurant_id": "R109",
+    "review_count": 1621,
+    "delivery_fee": 20,
+    "packaging_fee": 5,
+    "minimum_order": 0,
+    "group_order_enabled": true,
+    "image": null,
+    "is_simulated": true,
+    "offers": [
+      {
+        "code": "SAVE15",
+        "discount_percent": 15,
+        "max_discount": 75,
+        "min_order": 199,
+        "active": true,
+        "is_simulated": true
+      }
+    ],
+    "reviews": [
+      {
+        "rating": 3,
+        "comment": "Average experience.",
+        "is_simulated": true
+      },
+      {
+        "rating": 4,
+        "comment": "Food was packed neatly.",
+        "is_simulated": true
+      },
+      {
+        "rating": 5,
+        "comment": "Would order again.",
+        "is_simulated": true
+      }
+    ]
+  },
+  {
+    "restaurant_id": "R110",
+    "review_count": 60,
+    "delivery_fee": 25,
+    "packaging_fee": 10,
+    "minimum_order": 149,
+    "group_order_enabled": true,
+    "image": null,
+    "is_simulated": true,
+    "offers": [
+      {
+        "code": "SAVE20",
+        "discount_percent": 20,
+        "max_discount": 100,
+        "min_order": 199,
+        "active": true,
+        "is_simulated": true
+      }
+    ],
+    "reviews": [
+      {
+        "rating": 3,
+        "comment": "Average experience.",
+        "is_simulated": true
+      },
+      {
+        "rating": 4,
+        "comment": "Good taste and portion size.",
+        "is_simulated": true
+      },
+      {
+        "rating": 5,
+        "comment": "Would order again.",
+        "is_simulated": true
+      }
+    ]
+  },
+  {
+    "restaurant_id": "R111",
+    "review_count": 2033,
+    "delivery_fee": 25,
+    "packaging_fee": 10,
+    "minimum_order": 149,
+    "group_order_enabled": true,
+    "image": null,
+    "is_simulated": true,
+    "offers": [
+      {
+        "code": "SAVE30",
+        "discount_percent": 30,
+        "max_discount": 100,
+        "min_order": 199,
+        "active": true,
+        "is_simulated": true
+      }
+    ],
+    "reviews": [
+      {
+        "rating": 3,
+        "comment": "Average experience.",
+        "is_simulated": true
+      },
+      {
+        "rating": 5,
+        "comment": "Would order again.",
+        "is_simulated": true
+      },
+      {
+        "rating": 4,
+        "comment": "Good taste and portion size.",
+        "is_simulated": true
+      }
+    ]
+  },
+  {
+    "restaurant_id": "R112",
+    "review_count": 1028,
+    "delivery_fee": 40,
+    "packaging_fee": 15,
+    "minimum_order": 0,
+    "group_order_enabled": true,
+    "image": null,
+    "is_simulated": true,
+    "offers": [
+      {
+        "code": "SAVE15",
+        "discount_percent": 15,
+        "max_discount": 75,
+        "min_order": 199,
+        "active": true,
+        "is_simulated": true
+      }
+    ],
+    "reviews": [
+      {
+        "rating": 5,
+        "comment": "Enjoyed the food and packaging.",
+        "is_simulated": true
+      },
+      {
+        "rating": 4,
+        "comment": "Food was packed neatly.",
+        "is_simulated": true
+      },
+      {
+        "rating": 3,
+        "comment": "Average experience.",
+        "is_simulated": true
+      }
+    ]
+  },
+  {
+    "restaurant_id": "R113",
+    "review_count": 1611,
+    "delivery_fee": 30,
+    "packaging_fee": 5,
+    "minimum_order": 99,
+    "group_order_enabled": true,
+    "image": null,
+    "is_simulated": true,
+    "offers": [
+      {
+        "code": "SAVE25",
+        "discount_percent": 25,
+        "max_discount": 50,
+        "min_order": 199,
+        "active": true,
+        "is_simulated": true
+      }
+    ],
+    "reviews": [
+      {
+        "rating": 4,
+        "comment": "Good taste and portion size.",
+        "is_simulated": true
+      },
+      {
+        "rating": 4,
+        "comment": "Food was packed neatly.",
+        "is_simulated": true
+      },
+      {
+        "rating": 5,
+        "comment": "Enjoyed the food and packaging.",
+        "is_simulated": true
+      }
+    ]
+  },
+  {
+    "restaurant_id": "R114",
+    "review_count": 458,
+    "delivery_fee": 40,
+    "packaging_fee": 15,
+    "minimum_order": 0,
+    "group_order_enabled": true,
+    "image": null,
+    "is_simulated": true,
+    "offers": [
+      {
+        "code": "SAVE25",
+        "discount_percent": 25,
+        "max_discount": 100,
+        "min_order": 199,
+        "active": true,
+        "is_simulated": true
+      }
+    ],
+    "reviews": [
+      {
+        "rating": 4,
+        "comment": "Good taste and portion size.",
+        "is_simulated": true
+      },
+      {
+        "rating": 3,
+        "comment": "Average experience.",
+        "is_simulated": true
+      },
+      {
+        "rating": 4,
+        "comment": "Food was packed neatly.",
+        "is_simulated": true
+      }
+    ]
+  },
+  {
+    "restaurant_id": "R115",
+    "review_count": 356,
+    "delivery_fee": 30,
+    "packaging_fee": 10,
+    "minimum_order": 99,
+    "group_order_enabled": true,
+    "image": null,
+    "is_simulated": true,
+    "offers": [
+      {
+        "code": "SAVE15",
+        "discount_percent": 15,
+        "max_discount": 100,
+        "min_order": 199,
+        "active": true,
+        "is_simulated": true
+      }
+    ],
+    "reviews": [
+      {
+        "rating": 3,
+        "comment": "Average experience.",
+        "is_simulated": true
+      },
+      {
+        "rating": 5,
+        "comment": "Enjoyed the food and packaging.",
+        "is_simulated": true
+      },
+      {
+        "rating": 4,
+        "comment": "Good taste and portion size.",
+        "is_simulated": true
+      }
+    ]
+  },
+  {
+    "restaurant_id": "R116",
+    "review_count": 1606,
+    "delivery_fee": 25,
+    "packaging_fee": 15,
+    "minimum_order": 149,
+    "group_order_enabled": true,
+    "image": null,
+    "is_simulated": true,
+    "offers": [
+      {
+        "code": "SAVE30",
+        "discount_percent": 30,
+        "max_discount": 50,
+        "min_order": 199,
+        "active": true,
+        "is_simulated": true
+      }
+    ],
+    "reviews": [
+      {
+        "rating": 5,
+        "comment": "Would order again.",
+        "is_simulated": true
+      },
+      {
+        "rating": 5,
+        "comment": "Enjoyed the food and packaging.",
+        "is_simulated": true
+      },
+      {
+        "rating": 3,
+        "comment": "Average experience.",
+        "is_simulated": true
+      }
+    ]
+  },
+  {
+    "restaurant_id": "R117",
+    "review_count": 981,
+    "delivery_fee": 15,
+    "packaging_fee": 15,
+    "minimum_order": 0,
+    "group_order_enabled": true,
+    "image": null,
+    "is_simulated": true,
+    "offers": [
+      {
+        "code": "SAVE20",
+        "discount_percent": 20,
+        "max_discount": 100,
+        "min_order": 199,
+        "active": false,
+        "is_simulated": true
+      }
+    ],
+    "reviews": [
+      {
+        "rating": 5,
+        "comment": "Enjoyed the food and packaging.",
+        "is_simulated": true
+      },
+      {
+        "rating": 3,
+        "comment": "Average experience.",
+        "is_simulated": true
+      },
+      {
+        "rating": 5,
+        "comment": "Would order again.",
+        "is_simulated": true
+      }
+    ]
+  },
+  {
+    "restaurant_id": "R118",
+    "review_count": 168,
+    "delivery_fee": 15,
+    "packaging_fee": 10,
+    "minimum_order": 0,
+    "group_order_enabled": true,
+    "image": null,
+    "is_simulated": true,
+    "offers": [
+      {
+        "code": "SAVE20",
+        "discount_percent": 20,
+        "max_discount": 75,
+        "min_order": 199,
+        "active": true,
+        "is_simulated": true
+      }
+    ],
+    "reviews": [
+      {
+        "rating": 4,
+        "comment": "Food was packed neatly.",
+        "is_simulated": true
+      },
+      {
+        "rating": 5,
+        "comment": "Would order again.",
+        "is_simulated": true
+      },
+      {
+        "rating": 4,
+        "comment": "Good taste and portion size.",
+        "is_simulated": true
+      }
+    ]
+  },
+  {
+    "restaurant_id": "R119",
+    "review_count": 1050,
+    "delivery_fee": 40,
+    "packaging_fee": 15,
+    "minimum_order": 149,
+    "group_order_enabled": true,
+    "image": null,
+    "is_simulated": true,
+    "offers": [
+      {
+        "code": "SAVE15",
+        "discount_percent": 15,
+        "max_discount": 100,
+        "min_order": 199,
+        "active": true,
+        "is_simulated": true
+      }
+    ],
+    "reviews": [
+      {
+        "rating": 4,
+        "comment": "Good taste and portion size.",
+        "is_simulated": true
+      },
+      {
+        "rating": 5,
+        "comment": "Would order again.",
+        "is_simulated": true
+      },
+      {
+        "rating": 5,
+        "comment": "Enjoyed the food and packaging.",
+        "is_simulated": true
+      }
+    ]
+  },
+  {
+    "restaurant_id": "R120",
+    "review_count": 1616,
+    "delivery_fee": 40,
+    "packaging_fee": 5,
+    "minimum_order": 99,
+    "group_order_enabled": true,
+    "image": null,
+    "is_simulated": true,
+    "offers": [
+      {
+        "code": "SAVE10",
+        "discount_percent": 10,
+        "max_discount": 100,
+        "min_order": 199,
+        "active": true,
+        "is_simulated": true
+      }
+    ],
+    "reviews": [
+      {
+        "rating": 4,
+        "comment": "Good taste and portion size.",
+        "is_simulated": true
+      },
+      {
+        "rating": 5,
+        "comment": "Would order again.",
+        "is_simulated": true
+      },
+      {
+        "rating": 3,
+        "comment": "Average experience.",
+        "is_simulated": true
+      }
+    ]
+  }
+]

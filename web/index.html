@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f9f7f1">
+<title>Twiggy Genie — Good food, your way.</title>
+<link rel="stylesheet" href="/assets/style.css">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='48' height='48'%3E%3Crect width='48' height='48' rx='12' fill='%23d9512f'/%3E%3Ctext x='24' y='34' text-anchor='middle' font-family='Arial' font-size='33' fill='white'%3E%E2%9C%B3%3C/text%3E%3C/svg%3E">
+</head>
+<body>
+<header class="topbar">
+  <button class="brand" data-view="genie" aria-label="Twiggy Genie home"><span class="brand-mark">✳</span><span>twiggy<span class="brand-dot">.</span><small>GENIE</small></span></button>
+  <button class="location-btn" id="locationBtn"><span class="loc-icon">⌖</span><span><small>Delivering to</small><strong id="headerCity">Bengaluru</strong></span><span class="chevron">⌄</span></button>
+  <div class="header-actions"><span class="connection" id="connection"><i></i> Connecting</span><button class="icon-button mobile-cart" id="cartToggle" aria-label="Open cart">▤ <span id="mobileCount">0</span></button><button class="account" id="accountBtn" aria-label="Account"><span class="account-avatar" id="accountAvatar">G</span><span id="accountLabel">Guest</span><span class="chevron">⌄</span></button></div>
+</header>
+<div class="app-layout">
+  <aside class="sidebar">
+    <button class="new-chat" id="newChat"><span>＋</span> New conversation</button>
+    <nav class="main-nav" aria-label="Main navigation">
+      <button class="nav active" data-view="genie"><span class="nav-icon">✦</span> Genie assistant</button>
+      <button class="nav" data-view="discover"><span class="nav-icon">◉</span> Discover food</button>
+      <button class="nav" data-view="orders"><span class="nav-icon">◷</span> My orders</button>
+      <button class="nav" data-view="preferences"><span class="nav-icon">⚙</span> Preferences</button>
+    </nav>
+    <div class="sidebar-profile">
+      <div class="section-label">YOUR PREFERENCES <button class="text-button" data-view="preferences">Edit</button></div>
+      <div class="profile-row"><span class="profile-icon green">◉</span><div><small>Diet</small><strong id="sideDiet">Vegetarian</strong></div></div>
+      <div class="profile-row"><span class="profile-icon orange">₹</span><div><small>Order budget</small><strong id="sideBudget">₹500</strong></div></div>
+      <div class="profile-row"><span class="profile-icon yellow">!</span><div><small>Allergens to avoid</small><strong id="sideAllergens">None selected</strong></div></div>
+    </div>
+    <div class="sidebar-bottom"><span class="safe-icon">✓</span><div><strong>Safety first</strong><small>Diet, allergies and confirmation enforced by the server.</small></div></div>
+  </aside>
+  <main class="workspace">
+    <section id="genieView" class="view genie-view">
+      <div class="view-heading chat-header"><div class="genie-avatar">✳</div><div class="heading-text"><h2>Genie assistant</h2><p id="chatStatus" role="status">Ready for your cravings</p></div><button class="quiet-button" id="clearView" title="Clear visible conversation">Clear chat</button></div>
+      <div class="chat-scroll" id="chatScroll">
+        <div id="welcome" class="welcome">
+          <div class="hero"><div class="hero-content"><div class="hero-tag"><span>✦</span> YOUR PERSONAL FOOD COMPANION</div><h1>Good food.<br><em>Your way.</em></h1><p>Tell Genie what you're craving. We'll find meals that fit your taste, diet and budget.</p><button class="hero-button" id="startChat">Start ordering <span>↗</span></button></div><div class="hero-photo" role="img" aria-label="Illustrative Indian meal spread"></div></div>
+          <div class="suggest-heading"><h3>What are you in the mood for?</h3><span>Try asking Genie</span></div>
+          <div class="suggestions">
+            <button class="suggestion" data-prompt="Order something spicy vegetarian under 300, no peanuts, that arrives within 30 minutes"><span class="suggest-icon spice">🌶️</span><div><strong>Spicy under ₹300</strong><small>Vegetarian, peanut-free</small></div><span class="suggest-arrow">↗</span></button>
+            <button class="suggestion" data-prompt="Get me a light vegetarian dinner"><span class="suggest-icon salad">🥗</span><div><strong>Light dinner</strong><small>Fresh and satisfying</small></div><span class="suggest-arrow">↗</span></button>
+            <button class="suggestion" data-prompt="Find a dessert under 150"><span class="suggest-icon dessert">🍮</span><div><strong>Sweet cravings</strong><small>Something under ₹150</small></div><span class="suggest-arrow">↗</span></button>
+            <button class="suggestion" data-prompt="Show me Chinese food"><span class="suggest-icon noodles">🥢</span><div><strong>Chinese food</strong><small>Explore suitable options</small></div><span class="suggest-arrow">↗</span></button>
+          </div>
+          <div class="explore-line"><div><strong>Prefer to browse yourself?</strong><small>Discover restaurants and add dishes to your cart.</small></div><button class="outline-button" data-view="discover">Explore menu →</button></div>
+        </div>
+        <div id="messages" role="log" aria-live="polite"></div>
+      </div>
+      <div class="composer-area"><form id="chatForm" class="composer"><textarea id="message" rows="1" maxlength="1500" placeholder="Tell Genie what you're craving..." aria-label="Message Genie"></textarea><button id="send" type="submit" aria-label="Send message">↑</button></form><p>Orders are only placed after your confirmation. Competition simulation.</p></div>
+    </section>
+    <section id="discoverView" class="view scroll-view" hidden>
+      <div class="page-intro"><span class="section-label">EXPLORE YOUR CITY</span><h1>Discover food<span class="brand-dot">.</span></h1><p>Browse available restaurants and dishes that match your profile.</p></div>
+      <form id="searchForm" class="search-form"><label class="search-input"><span>⌕</span><input id="searchQuery" placeholder="Search dishes or cuisines" aria-label="Search dishes"></label><button class="primary-button" type="submit">Search</button></form>
+      <div class="filters" id="cuisines"><button class="chip active" data-cuisine="">All cuisines</button></div>
+      <div class="filter-row"><label>Max dish price <select id="filterPrice"><option value="">Your budget</option><option value="150">₹150</option><option value="250">₹250</option><option value="400">₹400</option><option value="600">₹600</option></select></label><label>Delivery ETA <select id="filterEta"><option value="">Any time</option><option value="20">20 min</option><option value="30">30 min</option><option value="45">45 min</option></select></label><label>Rating <select id="filterRating"><option value="">Any rating</option><option value="4">4.0+</option><option value="4.5">4.5+</option></select></label></div>
+      <div class="results-heading"><h3 id="resultTitle">Restaurants near you</h3><span id="resultCount" role="status"></span></div><div id="restaurantGrid" class="restaurant-grid"></div>
+    </section>
+    <section id="ordersView" class="view scroll-view" hidden>
+      <div class="page-intro"><span class="section-label">ORDER HISTORY</span><h1>My orders<span class="brand-dot">.</span></h1><p>Track your simulated deliveries and review your past orders.</p></div>
+      <div id="orderList" class="order-list"></div>
+    </section>
+    <section id="preferencesView" class="view scroll-view" hidden>
+      <div class="page-intro"><span class="section-label">PERSONALIZE GENIE</span><h1>Your preferences<span class="brand-dot">.</span></h1><p>Update your delivery location, diet, allergens and spending limit.</p></div>
+      <form id="profileForm" class="preferences-card">
+        <h3>Delivery details</h3><div class="form-grid"><label>City<select id="city"><option>Bengaluru</option><option>Mumbai</option><option>Delhi</option><option>Hyderabad</option><option>Chennai</option><option>Pune</option></select></label><label>Delivery address<input id="address" placeholder="City centre (demo)" maxlength="300"></label></div>
+        <details class="advanced"><summary>Optional delivery coordinates</summary><div class="form-grid"><label>Latitude<input id="lat" type="number" min="-90" max="90" step="any"></label><label>Longitude<input id="lng" type="number" min="-180" max="180" step="any"></label></div><p>Without coordinates, the simulator uses the selected city centre.</p></details>
+        <hr><h3>Diet and budget</h3><div class="form-grid"><label>Diet<select id="diet"><option value="veg">Vegetarian</option><option value="jain">Jain</option><option value="eggetarian">Eggetarian</option><option value="nonveg">Non-vegetarian</option></select></label><label>Default order budget (₹)<input id="budget" type="number" min="1" max="100000" value="500" required></label></div>
+        <h3>Allergens to avoid</h3><div class="allergen-grid" id="allergens"><label><input type="checkbox" value="peanut">Peanuts</label><label><input type="checkbox" value="dairy">Dairy</label><label><input type="checkbox" value="gluten">Gluten</label><label><input type="checkbox" value="egg">Egg</label><label><input type="checkbox" value="tree_nut">Tree nuts</label><label><input type="checkbox" value="shellfish">Shellfish</label><label><input type="checkbox" value="soy">Soy</label></div><p class="notice">Saving preferences clears your cart and invalidates existing order previews.</p><button class="primary-button" type="submit">Save preferences</button><p id="profileNote" role="status"></p>
+      </form>
+    </section>
+  </main>
+  <aside class="cart-panel" id="cartPanel" aria-label="Live cart">
+    <div class="cart-heading"><div><span class="section-label">YOUR ORDER</span><h2>Live cart <span id="count">0</span></h2></div><button class="icon-button cart-close" id="cartClose" aria-label="Close cart">×</button><span class="bag-icon">▤</span></div>
+    <div id="cartItems" class="cart-items"></div>
+    <div class="budget-card"><div><span>Budget used</span><strong id="budgetUsage">₹0 / ₹500</strong></div><div class="budget-bar" role="progressbar" aria-label="Budget used" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><span id="budgetFill"></span></div><small id="budgetRemaining">₹500 remaining</small></div>
+    <div class="cart-totals"><div><span>Subtotal</span><strong id="subtotal">₹0</strong></div><div><span>Delivery ETA (simulated)</span><strong id="eta">—</strong></div><div class="cart-total"><span>Total</span><strong id="total">₹0</strong></div></div>
+    <button id="checkout" class="primary-button checkout-button" disabled>Review order <span>→</span></button>
+    <div class="secure-note"><span>✓</span> No order without confirmation</div>
+    <div class="tracking-card"><div class="section-label">ORDER TRACKING</div><h3>Latest order</h3><div id="tracking"><p class="muted">No active order yet.</p></div><button class="text-button" data-view="orders">View order history →</button></div>
+  </aside>
+</div>
+<div class="mobile-scrim" id="scrim" hidden></div>
+<nav class="mobile-nav" aria-label="Mobile navigation"><button data-view="genie" class="active"><span>✦</span>Genie</button><button data-view="discover"><span>◉</span>Discover</button><button data-view="orders"><span>◷</span>Orders</button><button data-view="preferences"><span>⚙</span>Profile</button></nav>
+<dialog id="accountDialog" class="dialog"><div class="dialog-heading"><div><span class="section-label">YOUR ACCOUNT</span><h2 id="accountTitle">Sign in</h2></div><button class="icon-button" data-close="accountDialog" aria-label="Close">×</button></div><div id="signedInPanel" hidden><p>You are signed in. Your profile and orders belong to this account.</p><button id="signOut" class="outline-button full">Sign out and start guest session</button></div><form id="accountForm"><label>Email<input id="email" type="email" required></label><label>Password<input id="password" type="password" minlength="8" required></label><button type="submit" class="primary-button full">Continue</button><button id="toggleAuth" type="button" class="text-button full">Create an account</button><p id="authNote" role="status" class="muted">Guest mode is available for the competition demo.</p></form></dialog>
+<dialog id="menuDialog" class="dialog menu-dialog"><div class="dialog-heading"><div><span class="section-label" id="menuCuisine">MENU</span><h2 id="menuTitle">Restaurant menu</h2><p id="menuMeta" class="muted"></p></div><button data-close="menuDialog" class="icon-button" aria-label="Close menu">×</button></div><label class="menu-toggle"><input type="checkbox" id="eligibleOnly" checked> Show dishes eligible for my profile</label><div id="menuList"></div></dialog>
+<dialog id="checkoutDialog" class="dialog"><div class="dialog-heading"><div><span class="section-label">CHECKOUT</span><h2 id="checkoutTitle">Review your order</h2></div><button class="icon-button" data-close="checkoutDialog" aria-label="Close checkout">×</button></div><div id="previewContent"></div><p id="checkoutNote" role="status"></p><button class="primary-button full" id="approveOrder">Confirm order</button><button class="text-button full" data-close="checkoutDialog">Not now</button></dialog>
+<dialog id="resetDialog" class="dialog"><h2>Start a new conversation?</h2><p>This clears the visible chat, but your server-side cart and orders stay intact.</p><div class="dialog-actions"><button class="outline-button" data-close="resetDialog">Keep chat</button><button class="primary-button" id="resetConfirm">Clear chat</button></div></dialog>
+<div id="toast" class="toast" role="status" hidden></div>
+<script src="/assets/app.js" defer></script>
+<script src="/assets/voice.js" defer></script>
+<script src="/assets/group.js" defer></script>
+</body></html>
